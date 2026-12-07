@@ -1,0 +1,1751 @@
+TicketID,Scenario,Date,Week,Category,FirstResponseMinutes,ResolutionMinutes,SLATargetMinutes,SLAMet
+B-0001,Before,2026-11-02,1,System access,18,37,60,1
+B-0002,Before,2026-11-03,1,Multifactor authentication,18,37,60,1
+B-0003,Before,2026-11-04,1,Website access,18,38,60,1
+B-0004,Before,2026-11-05,1,Prescription authorization,18,37,60,1
+B-0005,Before,2026-11-06,1,Password and account,18,37,60,1
+B-0006,Before,2026-11-07,1,Multifactor authentication,12,75,60,0
+B-0007,Before,2026-11-08,1,Password and account,18,37,60,1
+B-0008,Before,2026-11-09,2,System access,18,75,60,0
+B-0009,Before,2026-11-10,2,TowsonChart login,18,38,60,1
+B-0010,Before,2026-11-11,2,Multifactor authentication,12,38,60,1
+B-0011,Before,2026-11-12,2,Password and account,12,38,60,1
+B-0012,Before,2026-11-13,2,System access,18,38,60,1
+B-0013,Before,2026-11-14,2,TowsonChart login,12,38,60,1
+B-0014,Before,2026-11-15,2,Multifactor authentication,12,38,60,1
+B-0015,Before,2026-11-16,3,VPN / Citrix,18,37,60,1
+B-0016,Before,2026-11-17,3,Multifactor authentication,18,75,60,0
+B-0017,Before,2026-11-18,3,System access,12,38,60,1
+B-0018,Before,2026-11-19,3,Password and account,18,38,60,1
+B-0019,Before,2026-11-20,3,System access,18,75,60,0
+B-0020,Before,2026-11-21,3,TowsonChart login,12,37,60,1
+B-0021,Before,2026-11-22,3,TowsonChart login,18,38,60,1
+B-0022,Before,2026-11-23,4,System access,12,37,60,1
+B-0023,Before,2026-11-24,4,TowsonChart login,12,37,60,1
+B-0024,Before,2026-11-25,4,TowsonChart login,12,38,60,1
+B-0025,Before,2026-11-26,4,Multifactor authentication,12,75,60,0
+B-0026,Before,2026-11-27,4,TowsonChart login,18,37,60,1
+B-0027,Before,2026-11-28,4,Multifactor authentication,18,38,60,1
+B-0028,Before,2026-11-29,4,Multifactor authentication,12,38,60,1
+B-0029,Before,2026-11-02,1,TowsonChart login,12,37,60,1
+B-0030,Before,2026-11-03,1,System access,18,38,60,1
+B-0031,Before,2026-11-04,1,VPN / Citrix,18,37,60,1
+B-0032,Before,2026-11-05,1,Prescription authorization,18,37,60,1
+B-0033,Before,2026-11-06,1,System access,12,75,60,0
+B-0034,Before,2026-11-07,1,Multifactor authentication,12,37,60,1
+B-0035,Before,2026-11-08,1,Prescription authorization,12,37,60,1
+B-0036,Before,2026-11-09,2,TowsonChart login,18,75,60,0
+B-0037,Before,2026-11-10,2,Multifactor authentication,12,37,60,1
+B-0038,Before,2026-11-11,2,VPN / Citrix,18,75,60,0
+B-0039,Before,2026-11-12,2,Password and account,18,38,60,1
+B-0040,Before,2026-11-13,2,TowsonChart login,18,38,60,1
+B-0041,Before,2026-11-14,2,Password and account,12,75,60,0
+B-0042,Before,2026-11-15,2,Password and account,18,75,60,0
+B-0043,Before,2026-11-16,3,System access,18,75,60,0
+B-0044,Before,2026-11-17,3,Password and account,18,37,60,1
+B-0045,Before,2026-11-18,3,TowsonChart login,18,75,60,0
+B-0046,Before,2026-11-19,3,System access,18,37,60,1
+B-0047,Before,2026-11-20,3,Password and account,18,37,60,1
+B-0048,Before,2026-11-21,3,Password and account,12,37,60,1
+B-0049,Before,2026-11-22,3,System access,18,38,60,1
+B-0050,Before,2026-11-23,4,Password and account,12,37,60,1
+B-0051,Before,2026-11-24,4,TowsonChart login,18,75,60,0
+B-0052,Before,2026-11-25,4,Prescription authorization,18,38,60,1
+B-0053,Before,2026-11-26,4,Password and account,12,38,60,1
+B-0054,Before,2026-11-27,4,Password and account,12,37,60,1
+B-0055,Before,2026-11-28,4,TowsonChart login,18,38,60,1
+B-0056,Before,2026-11-29,4,Multifactor authentication,18,75,60,0
+B-0057,Before,2026-11-02,1,VPN / Citrix,12,37,60,1
+B-0058,Before,2026-11-03,1,System access,12,75,60,0
+B-0059,Before,2026-11-04,1,Password and account,18,37,60,1
+B-0060,Before,2026-11-05,1,Multifactor authentication,18,38,60,1
+B-0061,Before,2026-11-06,1,Multifactor authentication,12,38,60,1
+B-0062,Before,2026-11-07,1,Password and account,12,38,60,1
+B-0063,Before,2026-11-08,1,VPN / Citrix,12,37,60,1
+B-0064,Before,2026-11-09,2,TowsonChart login,18,38,60,1
+B-0065,Before,2026-11-10,2,TowsonChart login,12,38,60,1
+B-0066,Before,2026-11-11,2,Website access,12,75,60,0
+B-0067,Before,2026-11-12,2,TowsonChart login,18,38,60,1
+B-0068,Before,2026-11-13,2,Password and account,12,38,60,1
+B-0069,Before,2026-11-14,2,Password and account,12,75,60,0
+B-0070,Before,2026-11-15,2,Password and account,12,75,60,0
+B-0071,Before,2026-11-16,3,Password and account,18,38,60,1
+B-0072,Before,2026-11-17,3,Password and account,18,37,60,1
+B-0073,Before,2026-11-18,3,Multifactor authentication,12,37,60,1
+B-0074,Before,2026-11-19,3,Password and account,12,38,60,1
+B-0075,Before,2026-11-20,3,Multifactor authentication,12,37,60,1
+B-0076,Before,2026-11-21,3,Website access,12,37,60,1
+B-0077,Before,2026-11-22,3,VPN / Citrix,18,37,60,1
+B-0078,Before,2026-11-23,4,Website access,18,75,60,0
+B-0079,Before,2026-11-24,4,Password and account,18,38,60,1
+B-0080,Before,2026-11-25,4,Website access,18,37,60,1
+B-0081,Before,2026-11-26,4,System access,12,38,60,1
+B-0082,Before,2026-11-27,4,Multifactor authentication,12,75,60,0
+B-0083,Before,2026-11-28,4,Password and account,18,38,60,1
+B-0084,Before,2026-11-29,4,Website access,12,75,60,0
+B-0085,Before,2026-11-02,1,Password and account,18,75,60,0
+B-0086,Before,2026-11-03,1,System access,18,37,60,1
+B-0087,Before,2026-11-04,1,Website access,18,75,60,0
+B-0088,Before,2026-11-05,1,Password and account,18,38,60,1
+B-0089,Before,2026-11-06,1,Multifactor authentication,12,75,60,0
+B-0090,Before,2026-11-07,1,Password and account,18,38,60,1
+B-0091,Before,2026-11-08,1,VPN / Citrix,12,75,60,0
+B-0092,Before,2026-11-09,2,Password and account,12,38,60,1
+B-0093,Before,2026-11-10,2,TowsonChart login,12,75,60,0
+B-0094,Before,2026-11-11,2,Multifactor authentication,12,38,60,1
+B-0095,Before,2026-11-12,2,Password and account,18,75,60,0
+B-0096,Before,2026-11-13,2,Prescription authorization,12,38,60,1
+B-0097,Before,2026-11-14,2,TowsonChart login,12,37,60,1
+B-0098,Before,2026-11-15,2,Multifactor authentication,18,38,60,1
+B-0099,Before,2026-11-16,3,Password and account,12,37,60,1
+B-0100,Before,2026-11-17,3,Website access,18,37,60,1
+B-0101,Before,2026-11-18,3,VPN / Citrix,12,37,60,1
+B-0102,Before,2026-11-19,3,Password and account,12,37,60,1
+B-0103,Before,2026-11-20,3,Prescription authorization,12,38,60,1
+B-0104,Before,2026-11-21,3,Prescription authorization,12,38,60,1
+B-0105,Before,2026-11-22,3,Multifactor authentication,12,75,60,0
+B-0106,Before,2026-11-23,4,Prescription authorization,18,75,60,0
+B-0107,Before,2026-11-24,4,Prescription authorization,18,38,60,1
+B-0108,Before,2026-11-25,4,System access,18,37,60,1
+B-0109,Before,2026-11-26,4,Password and account,12,37,60,1
+B-0110,Before,2026-11-27,4,Multifactor authentication,12,38,60,1
+B-0111,Before,2026-11-28,4,System access,12,38,60,1
+B-0112,Before,2026-11-29,4,Password and account,18,37,60,1
+B-0113,Before,2026-11-02,1,TowsonChart login,18,37,60,1
+B-0114,Before,2026-11-03,1,Password and account,18,38,60,1
+B-0115,Before,2026-11-04,1,TowsonChart login,12,75,60,0
+B-0116,Before,2026-11-05,1,System access,18,75,60,0
+B-0117,Before,2026-11-06,1,TowsonChart login,18,38,60,1
+B-0118,Before,2026-11-07,1,Multifactor authentication,12,38,60,1
+B-0119,Before,2026-11-08,1,Password and account,18,75,60,0
+B-0120,Before,2026-11-09,2,Password and account,12,75,60,0
+B-0121,Before,2026-11-10,2,Multifactor authentication,18,75,60,0
+B-0122,Before,2026-11-11,2,TowsonChart login,18,38,60,1
+B-0123,Before,2026-11-12,2,VPN / Citrix,12,37,60,1
+B-0124,Before,2026-11-13,2,Password and account,12,38,60,1
+B-0125,Before,2026-11-14,2,Multifactor authentication,18,75,60,0
+B-0126,Before,2026-11-15,2,TowsonChart login,12,37,60,1
+B-0127,Before,2026-11-16,3,System access,12,37,60,1
+B-0128,Before,2026-11-17,3,VPN / Citrix,12,75,60,0
+B-0129,Before,2026-11-18,3,Prescription authorization,18,75,60,0
+B-0130,Before,2026-11-19,3,Multifactor authentication,18,38,60,1
+B-0131,Before,2026-11-20,3,Website access,12,37,60,1
+B-0132,Before,2026-11-21,3,Website access,18,37,60,1
+B-0133,Before,2026-11-22,3,Website access,12,38,60,1
+B-0134,Before,2026-11-23,4,TowsonChart login,12,37,60,1
+B-0135,Before,2026-11-24,4,Multifactor authentication,12,38,60,1
+B-0136,Before,2026-11-25,4,System access,18,75,60,0
+B-0137,Before,2026-11-26,4,Password and account,12,38,60,1
+B-0138,Before,2026-11-27,4,Password and account,12,75,60,0
+B-0139,Before,2026-11-28,4,TowsonChart login,18,38,60,1
+B-0140,Before,2026-11-29,4,System access,18,37,60,1
+B-0141,Before,2026-11-02,1,Website access,18,38,60,1
+B-0142,Before,2026-11-03,1,Prescription authorization,18,75,60,0
+B-0143,Before,2026-11-04,1,Prescription authorization,18,75,60,0
+B-0144,Before,2026-11-05,1,TowsonChart login,18,38,60,1
+B-0145,Before,2026-11-06,1,VPN / Citrix,12,37,60,1
+B-0146,Before,2026-11-07,1,TowsonChart login,12,37,60,1
+B-0147,Before,2026-11-08,1,TowsonChart login,12,75,60,0
+B-0148,Before,2026-11-09,2,TowsonChart login,18,38,60,1
+B-0149,Before,2026-11-10,2,TowsonChart login,12,38,60,1
+B-0150,Before,2026-11-11,2,VPN / Citrix,18,38,60,1
+B-0151,Before,2026-11-12,2,System access,18,37,60,1
+B-0152,Before,2026-11-13,2,Prescription authorization,18,38,60,1
+B-0153,Before,2026-11-14,2,TowsonChart login,12,38,60,1
+B-0154,Before,2026-11-15,2,Multifactor authentication,18,38,60,1
+B-0155,Before,2026-11-16,3,VPN / Citrix,12,38,60,1
+B-0156,Before,2026-11-17,3,Multifactor authentication,12,75,60,0
+B-0157,Before,2026-11-18,3,Password and account,12,37,60,1
+B-0158,Before,2026-11-19,3,Password and account,18,75,60,0
+B-0159,Before,2026-11-20,3,VPN / Citrix,12,75,60,0
+B-0160,Before,2026-11-21,3,System access,12,37,60,1
+B-0161,Before,2026-11-22,3,Multifactor authentication,18,37,60,1
+B-0162,Before,2026-11-23,4,Password and account,12,38,60,1
+B-0163,Before,2026-11-24,4,Multifactor authentication,12,37,60,1
+B-0164,Before,2026-11-25,4,TowsonChart login,12,38,60,1
+B-0165,Before,2026-11-26,4,Prescription authorization,12,38,60,1
+B-0166,Before,2026-11-27,4,VPN / Citrix,18,37,60,1
+B-0167,Before,2026-11-28,4,TowsonChart login,18,37,60,1
+B-0168,Before,2026-11-29,4,System access,18,38,60,1
+B-0169,Before,2026-11-02,1,TowsonChart login,18,75,60,0
+B-0170,Before,2026-11-03,1,Password and account,18,37,60,1
+B-0171,Before,2026-11-04,1,Website access,18,37,60,1
+B-0172,Before,2026-11-05,1,Multifactor authentication,18,37,60,1
+B-0173,Before,2026-11-06,1,TowsonChart login,18,38,60,1
+B-0174,Before,2026-11-07,1,Password and account,12,37,60,1
+B-0175,Before,2026-11-08,1,VPN / Citrix,12,37,60,1
+B-0176,Before,2026-11-09,2,System access,18,37,60,1
+B-0177,Before,2026-11-10,2,VPN / Citrix,12,75,60,0
+B-0178,Before,2026-11-11,2,Password and account,18,38,60,1
+B-0179,Before,2026-11-12,2,VPN / Citrix,18,37,60,1
+B-0180,Before,2026-11-13,2,Prescription authorization,18,75,60,0
+B-0181,Before,2026-11-14,2,TowsonChart login,12,38,60,1
+B-0182,Before,2026-11-15,2,TowsonChart login,12,37,60,1
+B-0183,Before,2026-11-16,3,Password and account,12,37,60,1
+B-0184,Before,2026-11-17,3,Password and account,18,38,60,1
+B-0185,Before,2026-11-18,3,TowsonChart login,18,38,60,1
+B-0186,Before,2026-11-19,3,TowsonChart login,12,37,60,1
+B-0187,Before,2026-11-20,3,Prescription authorization,18,37,60,1
+B-0188,Before,2026-11-21,3,Website access,12,75,60,0
+B-0189,Before,2026-11-22,3,Website access,18,75,60,0
+B-0190,Before,2026-11-23,4,TowsonChart login,18,38,60,1
+B-0191,Before,2026-11-24,4,Password and account,12,38,60,1
+B-0192,Before,2026-11-25,4,Password and account,18,38,60,1
+B-0193,Before,2026-11-26,4,TowsonChart login,12,37,60,1
+B-0194,Before,2026-11-27,4,Multifactor authentication,12,75,60,0
+B-0195,Before,2026-11-28,4,TowsonChart login,18,37,60,1
+B-0196,Before,2026-11-29,4,Multifactor authentication,18,37,60,1
+B-0197,Before,2026-11-02,1,VPN / Citrix,12,38,60,1
+B-0198,Before,2026-11-03,1,Password and account,18,38,60,1
+B-0199,Before,2026-11-04,1,Password and account,12,38,60,1
+B-0200,Before,2026-11-05,1,TowsonChart login,12,37,60,1
+B-0201,Before,2026-11-06,1,Website access,18,37,60,1
+B-0202,Before,2026-11-07,1,Password and account,18,38,60,1
+B-0203,Before,2026-11-08,1,Password and account,12,37,60,1
+B-0204,Before,2026-11-09,2,TowsonChart login,18,75,60,0
+B-0205,Before,2026-11-10,2,Prescription authorization,18,37,60,1
+B-0206,Before,2026-11-11,2,Password and account,18,38,60,1
+B-0207,Before,2026-11-12,2,Prescription authorization,18,37,60,1
+B-0208,Before,2026-11-13,2,Password and account,12,37,60,1
+B-0209,Before,2026-11-14,2,System access,12,37,60,1
+B-0210,Before,2026-11-15,2,TowsonChart login,18,38,60,1
+B-0211,Before,2026-11-16,3,Prescription authorization,18,38,60,1
+B-0212,Before,2026-11-17,3,Multifactor authentication,12,37,60,1
+B-0213,Before,2026-11-18,3,System access,18,37,60,1
+B-0214,Before,2026-11-19,3,Password and account,18,38,60,1
+B-0215,Before,2026-11-20,3,Multifactor authentication,18,38,60,1
+B-0216,Before,2026-11-21,3,System access,12,37,60,1
+B-0217,Before,2026-11-22,3,Multifactor authentication,18,37,60,1
+B-0218,Before,2026-11-23,4,Multifactor authentication,18,37,60,1
+B-0219,Before,2026-11-24,4,Website access,12,37,60,1
+B-0220,Before,2026-11-25,4,Multifactor authentication,18,38,60,1
+B-0221,Before,2026-11-26,4,Password and account,12,37,60,1
+B-0222,Before,2026-11-27,4,TowsonChart login,18,38,60,1
+B-0223,Before,2026-11-28,4,Password and account,18,75,60,0
+B-0224,Before,2026-11-29,4,Password and account,12,38,60,1
+B-0225,Before,2026-11-02,1,Website access,12,37,60,1
+B-0226,Before,2026-11-03,1,Password and account,12,38,60,1
+B-0227,Before,2026-11-04,1,Multifactor authentication,18,38,60,1
+B-0228,Before,2026-11-05,1,Password and account,12,37,60,1
+B-0229,Before,2026-11-06,1,Website access,18,37,60,1
+B-0230,Before,2026-11-07,1,Multifactor authentication,18,37,60,1
+B-0231,Before,2026-11-08,1,Password and account,12,37,60,1
+B-0232,Before,2026-11-09,2,Prescription authorization,12,38,60,1
+B-0233,Before,2026-11-10,2,VPN / Citrix,18,38,60,1
+B-0234,Before,2026-11-11,2,TowsonChart login,18,38,60,1
+B-0235,Before,2026-11-12,2,VPN / Citrix,12,38,60,1
+B-0236,Before,2026-11-13,2,Password and account,18,75,60,0
+B-0237,Before,2026-11-14,2,System access,18,37,60,1
+B-0238,Before,2026-11-15,2,Multifactor authentication,12,37,60,1
+B-0239,Before,2026-11-16,3,Multifactor authentication,18,75,60,0
+B-0240,Before,2026-11-17,3,Password and account,18,38,60,1
+B-0241,Before,2026-11-18,3,System access,12,75,60,0
+B-0242,Before,2026-11-19,3,Website access,12,38,60,1
+B-0243,Before,2026-11-20,3,Multifactor authentication,12,38,60,1
+B-0244,Before,2026-11-21,3,Multifactor authentication,12,75,60,0
+B-0245,Before,2026-11-22,3,Password and account,12,38,60,1
+B-0246,Before,2026-11-23,4,Password and account,12,38,60,1
+B-0247,Before,2026-11-24,4,Password and account,18,37,60,1
+B-0248,Before,2026-11-25,4,TowsonChart login,12,37,60,1
+B-0249,Before,2026-11-26,4,Password and account,12,37,60,1
+B-0250,Before,2026-11-27,4,Password and account,18,37,60,1
+B-0251,Before,2026-11-28,4,Password and account,18,38,60,1
+B-0252,Before,2026-11-29,4,TowsonChart login,18,75,60,0
+B-0253,Before,2026-11-02,1,TowsonChart login,18,37,60,1
+B-0254,Before,2026-11-03,1,TowsonChart login,18,75,60,0
+B-0255,Before,2026-11-04,1,Password and account,12,75,60,0
+B-0256,Before,2026-11-05,1,VPN / Citrix,12,37,60,1
+B-0257,Before,2026-11-06,1,Password and account,18,38,60,1
+B-0258,Before,2026-11-07,1,VPN / Citrix,18,37,60,1
+B-0259,Before,2026-11-08,1,System access,12,37,60,1
+B-0260,Before,2026-11-09,2,Password and account,18,37,60,1
+B-0261,Before,2026-11-10,2,System access,18,38,60,1
+B-0262,Before,2026-11-11,2,VPN / Citrix,18,38,60,1
+B-0263,Before,2026-11-12,2,System access,18,37,60,1
+B-0264,Before,2026-11-13,2,Multifactor authentication,18,75,60,0
+B-0265,Before,2026-11-14,2,TowsonChart login,18,37,60,1
+B-0266,Before,2026-11-15,2,Website access,18,75,60,0
+B-0267,Before,2026-11-16,3,Password and account,12,37,60,1
+B-0268,Before,2026-11-17,3,Multifactor authentication,12,37,60,1
+B-0269,Before,2026-11-18,3,Prescription authorization,12,75,60,0
+B-0270,Before,2026-11-19,3,Multifactor authentication,18,37,60,1
+B-0271,Before,2026-11-20,3,Password and account,18,75,60,0
+B-0272,Before,2026-11-21,3,Password and account,18,37,60,1
+B-0273,Before,2026-11-22,3,Password and account,18,38,60,1
+B-0274,Before,2026-11-23,4,TowsonChart login,18,37,60,1
+B-0275,Before,2026-11-24,4,Password and account,12,38,60,1
+B-0276,Before,2026-11-25,4,Password and account,12,38,60,1
+B-0277,Before,2026-11-26,4,Multifactor authentication,12,38,60,1
+B-0278,Before,2026-11-27,4,Password and account,18,38,60,1
+B-0279,Before,2026-11-28,4,Password and account,12,75,60,0
+B-0280,Before,2026-11-29,4,Multifactor authentication,18,37,60,1
+B-0281,Before,2026-11-02,1,TowsonChart login,18,37,60,1
+B-0282,Before,2026-11-03,1,VPN / Citrix,12,38,60,1
+B-0283,Before,2026-11-04,1,TowsonChart login,12,37,60,1
+B-0284,Before,2026-11-05,1,TowsonChart login,12,37,60,1
+B-0285,Before,2026-11-06,1,Password and account,12,37,60,1
+B-0286,Before,2026-11-07,1,Website access,18,38,60,1
+B-0287,Before,2026-11-08,1,Password and account,12,37,60,1
+B-0288,Before,2026-11-09,2,TowsonChart login,12,38,60,1
+B-0289,Before,2026-11-10,2,Website access,18,37,60,1
+B-0290,Before,2026-11-11,2,System access,12,37,60,1
+B-0291,Before,2026-11-12,2,Multifactor authentication,18,38,60,1
+B-0292,Before,2026-11-13,2,Password and account,18,37,60,1
+B-0293,Before,2026-11-14,2,Multifactor authentication,18,75,60,0
+B-0294,Before,2026-11-15,2,Multifactor authentication,12,38,60,1
+B-0295,Before,2026-11-16,3,TowsonChart login,12,38,60,1
+B-0296,Before,2026-11-17,3,Website access,12,38,60,1
+B-0297,Before,2026-11-18,3,Password and account,18,37,60,1
+B-0298,Before,2026-11-19,3,Password and account,18,75,60,0
+B-0299,Before,2026-11-20,3,TowsonChart login,18,38,60,1
+B-0300,Before,2026-11-21,3,Multifactor authentication,12,38,60,1
+B-0301,Before,2026-11-22,3,Password and account,18,38,60,1
+B-0302,Before,2026-11-23,4,Multifactor authentication,18,37,60,1
+B-0303,Before,2026-11-24,4,TowsonChart login,12,38,60,1
+B-0304,Before,2026-11-25,4,Password and account,18,75,60,0
+B-0305,Before,2026-11-26,4,TowsonChart login,18,38,60,1
+B-0306,Before,2026-11-27,4,System access,18,75,60,0
+B-0307,Before,2026-11-28,4,TowsonChart login,18,37,60,1
+B-0308,Before,2026-11-29,4,VPN / Citrix,18,38,60,1
+B-0309,Before,2026-11-02,1,TowsonChart login,18,75,60,0
+B-0310,Before,2026-11-03,1,Password and account,12,37,60,1
+B-0311,Before,2026-11-04,1,Multifactor authentication,12,38,60,1
+B-0312,Before,2026-11-05,1,Multifactor authentication,12,38,60,1
+B-0313,Before,2026-11-06,1,Multifactor authentication,18,37,60,1
+B-0314,Before,2026-11-07,1,VPN / Citrix,12,37,60,1
+B-0315,Before,2026-11-08,1,Password and account,12,75,60,0
+B-0316,Before,2026-11-09,2,Website access,18,37,60,1
+B-0317,Before,2026-11-10,2,VPN / Citrix,12,75,60,0
+B-0318,Before,2026-11-11,2,Website access,12,38,60,1
+B-0319,Before,2026-11-12,2,Password and account,12,38,60,1
+B-0320,Before,2026-11-13,2,TowsonChart login,18,38,60,1
+B-0321,Before,2026-11-14,2,TowsonChart login,18,38,60,1
+B-0322,Before,2026-11-15,2,Prescription authorization,12,38,60,1
+B-0323,Before,2026-11-16,3,System access,18,38,60,1
+B-0324,Before,2026-11-17,3,Password and account,18,38,60,1
+B-0325,Before,2026-11-18,3,Multifactor authentication,12,38,60,1
+B-0326,Before,2026-11-19,3,TowsonChart login,18,38,60,1
+B-0327,Before,2026-11-20,3,VPN / Citrix,12,37,60,1
+B-0328,Before,2026-11-21,3,TowsonChart login,18,38,60,1
+B-0329,Before,2026-11-22,3,Website access,12,38,60,1
+B-0330,Before,2026-11-23,4,TowsonChart login,12,38,60,1
+B-0331,Before,2026-11-24,4,Password and account,12,37,60,1
+B-0332,Before,2026-11-25,4,Password and account,12,37,60,1
+B-0333,Before,2026-11-26,4,System access,18,38,60,1
+B-0334,Before,2026-11-27,4,TowsonChart login,18,38,60,1
+B-0335,Before,2026-11-28,4,Website access,12,37,60,1
+B-0336,Before,2026-11-29,4,Prescription authorization,12,38,60,1
+B-0337,Before,2026-11-02,1,TowsonChart login,18,38,60,1
+B-0338,Before,2026-11-03,1,Multifactor authentication,18,38,60,1
+B-0339,Before,2026-11-04,1,Password and account,12,38,60,1
+B-0340,Before,2026-11-05,1,TowsonChart login,18,75,60,0
+B-0341,Before,2026-11-06,1,TowsonChart login,12,37,60,1
+B-0342,Before,2026-11-07,1,Password and account,18,37,60,1
+B-0343,Before,2026-11-08,1,TowsonChart login,12,37,60,1
+B-0344,Before,2026-11-09,2,Password and account,18,38,60,1
+B-0345,Before,2026-11-10,2,VPN / Citrix,12,37,60,1
+B-0346,Before,2026-11-11,2,VPN / Citrix,18,37,60,1
+B-0347,Before,2026-11-12,2,TowsonChart login,12,38,60,1
+B-0348,Before,2026-11-13,2,Password and account,12,37,60,1
+B-0349,Before,2026-11-14,2,VPN / Citrix,12,38,60,1
+B-0350,Before,2026-11-15,2,Website access,12,37,60,1
+B-0351,Before,2026-11-16,3,Prescription authorization,18,37,60,1
+B-0352,Before,2026-11-17,3,VPN / Citrix,12,75,60,0
+B-0353,Before,2026-11-18,3,VPN / Citrix,12,38,60,1
+B-0354,Before,2026-11-19,3,Password and account,12,37,60,1
+B-0355,Before,2026-11-20,3,Password and account,18,37,60,1
+B-0356,Before,2026-11-21,3,Password and account,18,37,60,1
+B-0357,Before,2026-11-22,3,Website access,12,38,60,1
+B-0358,Before,2026-11-23,4,Website access,12,75,60,0
+B-0359,Before,2026-11-24,4,Password and account,18,37,60,1
+B-0360,Before,2026-11-25,4,VPN / Citrix,12,38,60,1
+B-0361,Before,2026-11-26,4,Prescription authorization,12,38,60,1
+B-0362,Before,2026-11-27,4,TowsonChart login,18,37,60,1
+B-0363,Before,2026-11-28,4,TowsonChart login,18,37,60,1
+B-0364,Before,2026-11-29,4,Password and account,12,37,60,1
+B-0365,Before,2026-11-02,1,Multifactor authentication,12,37,60,1
+B-0366,Before,2026-11-03,1,System access,18,75,60,0
+B-0367,Before,2026-11-04,1,Website access,18,38,60,1
+B-0368,Before,2026-11-05,1,TowsonChart login,12,38,60,1
+B-0369,Before,2026-11-06,1,Prescription authorization,18,37,60,1
+B-0370,Before,2026-11-07,1,VPN / Citrix,18,75,60,0
+B-0371,Before,2026-11-08,1,Password and account,12,38,60,1
+B-0372,Before,2026-11-09,2,Website access,18,38,60,1
+B-0373,Before,2026-11-10,2,Password and account,18,38,60,1
+B-0374,Before,2026-11-11,2,Website access,12,37,60,1
+B-0375,Before,2026-11-12,2,Password and account,12,37,60,1
+B-0376,Before,2026-11-13,2,Website access,18,37,60,1
+B-0377,Before,2026-11-14,2,Website access,18,38,60,1
+B-0378,Before,2026-11-15,2,Password and account,12,75,60,0
+B-0379,Before,2026-11-16,3,Password and account,18,37,60,1
+B-0380,Before,2026-11-17,3,Website access,12,75,60,0
+B-0381,Before,2026-11-18,3,Prescription authorization,18,37,60,1
+B-0382,Before,2026-11-19,3,Password and account,18,75,60,0
+B-0383,Before,2026-11-20,3,Password and account,18,38,60,1
+B-0384,Before,2026-11-21,3,TowsonChart login,18,37,60,1
+B-0385,Before,2026-11-22,3,Prescription authorization,18,37,60,1
+B-0386,Before,2026-11-23,4,Password and account,18,75,60,0
+B-0387,Before,2026-11-24,4,TowsonChart login,18,37,60,1
+B-0388,Before,2026-11-25,4,Password and account,12,38,60,1
+B-0389,Before,2026-11-26,4,Password and account,18,75,60,0
+B-0390,Before,2026-11-27,4,TowsonChart login,12,75,60,0
+B-0391,Before,2026-11-28,4,TowsonChart login,18,38,60,1
+B-0392,Before,2026-11-29,4,Website access,12,37,60,1
+B-0393,Before,2026-11-02,1,Password and account,12,38,60,1
+B-0394,Before,2026-11-03,1,Password and account,18,75,60,0
+B-0395,Before,2026-11-04,1,Password and account,18,75,60,0
+B-0396,Before,2026-11-05,1,Multifactor authentication,12,38,60,1
+B-0397,Before,2026-11-06,1,Password and account,12,37,60,1
+B-0398,Before,2026-11-07,1,TowsonChart login,18,38,60,1
+B-0399,Before,2026-11-08,1,Multifactor authentication,12,37,60,1
+B-0400,Before,2026-11-09,2,Prescription authorization,12,38,60,1
+B-0401,Before,2026-11-10,2,Website access,18,38,60,1
+B-0402,Before,2026-11-11,2,TowsonChart login,12,38,60,1
+B-0403,Before,2026-11-12,2,TowsonChart login,18,75,60,0
+B-0404,Before,2026-11-13,2,Password and account,18,37,60,1
+B-0405,Before,2026-11-14,2,Prescription authorization,12,37,60,1
+B-0406,Before,2026-11-15,2,Password and account,12,38,60,1
+B-0407,Before,2026-11-16,3,TowsonChart login,12,37,60,1
+B-0408,Before,2026-11-17,3,Multifactor authentication,18,38,60,1
+B-0409,Before,2026-11-18,3,Website access,18,38,60,1
+B-0410,Before,2026-11-19,3,TowsonChart login,12,37,60,1
+B-0411,Before,2026-11-20,3,TowsonChart login,18,75,60,0
+B-0412,Before,2026-11-21,3,Password and account,18,37,60,1
+B-0413,Before,2026-11-22,3,Website access,12,75,60,0
+B-0414,Before,2026-11-23,4,Password and account,12,75,60,0
+B-0415,Before,2026-11-24,4,TowsonChart login,18,38,60,1
+B-0416,Before,2026-11-25,4,Password and account,18,38,60,1
+B-0417,Before,2026-11-26,4,Password and account,18,75,60,0
+B-0418,Before,2026-11-27,4,Password and account,12,38,60,1
+B-0419,Before,2026-11-28,4,Multifactor authentication,12,37,60,1
+B-0420,Before,2026-11-29,4,System access,12,75,60,0
+B-0421,Before,2026-11-02,1,Prescription authorization,12,38,60,1
+B-0422,Before,2026-11-03,1,TowsonChart login,18,37,60,1
+B-0423,Before,2026-11-04,1,System access,18,37,60,1
+B-0424,Before,2026-11-05,1,VPN / Citrix,12,38,60,1
+B-0425,Before,2026-11-06,1,System access,18,75,60,0
+B-0426,Before,2026-11-07,1,Multifactor authentication,12,75,60,0
+B-0427,Before,2026-11-08,1,Multifactor authentication,12,75,60,0
+B-0428,Before,2026-11-09,2,System access,12,37,60,1
+B-0429,Before,2026-11-10,2,Multifactor authentication,12,38,60,1
+B-0430,Before,2026-11-11,2,Multifactor authentication,18,37,60,1
+B-0431,Before,2026-11-12,2,TowsonChart login,12,75,60,0
+B-0432,Before,2026-11-13,2,Password and account,18,75,60,0
+B-0433,Before,2026-11-14,2,Website access,18,37,60,1
+B-0434,Before,2026-11-15,2,Multifactor authentication,12,38,60,1
+B-0435,Before,2026-11-16,3,VPN / Citrix,12,38,60,1
+B-0436,Before,2026-11-17,3,Multifactor authentication,18,37,60,1
+B-0437,Before,2026-11-18,3,Password and account,12,37,60,1
+B-0438,Before,2026-11-19,3,Password and account,18,75,60,0
+B-0439,Before,2026-11-20,3,Website access,18,38,60,1
+B-0440,Before,2026-11-21,3,Password and account,18,37,60,1
+B-0441,Before,2026-11-22,3,TowsonChart login,12,37,60,1
+B-0442,Before,2026-11-23,4,TowsonChart login,18,38,60,1
+B-0443,Before,2026-11-24,4,Multifactor authentication,18,38,60,1
+B-0444,Before,2026-11-25,4,System access,18,37,60,1
+B-0445,Before,2026-11-26,4,Multifactor authentication,12,38,60,1
+B-0446,Before,2026-11-27,4,Multifactor authentication,18,37,60,1
+B-0447,Before,2026-11-28,4,Website access,12,37,60,1
+B-0448,Before,2026-11-29,4,Prescription authorization,18,38,60,1
+B-0449,Before,2026-11-02,1,Password and account,12,37,60,1
+B-0450,Before,2026-11-03,1,VPN / Citrix,18,38,60,1
+B-0451,Before,2026-11-04,1,TowsonChart login,12,75,60,0
+B-0452,Before,2026-11-05,1,TowsonChart login,18,38,60,1
+B-0453,Before,2026-11-06,1,Website access,12,37,60,1
+B-0454,Before,2026-11-07,1,TowsonChart login,12,37,60,1
+B-0455,Before,2026-11-08,1,Multifactor authentication,12,38,60,1
+B-0456,Before,2026-11-09,2,Password and account,12,37,60,1
+B-0457,Before,2026-11-10,2,VPN / Citrix,18,37,60,1
+B-0458,Before,2026-11-11,2,Password and account,12,37,60,1
+B-0459,Before,2026-11-12,2,System access,18,75,60,0
+B-0460,Before,2026-11-13,2,Prescription authorization,18,38,60,1
+B-0461,Before,2026-11-14,2,Multifactor authentication,18,37,60,1
+B-0462,Before,2026-11-15,2,Password and account,18,37,60,1
+B-0463,Before,2026-11-16,3,Multifactor authentication,12,75,60,0
+B-0464,Before,2026-11-17,3,Password and account,12,37,60,1
+B-0465,Before,2026-11-18,3,Password and account,12,38,60,1
+B-0466,Before,2026-11-19,3,TowsonChart login,18,38,60,1
+B-0467,Before,2026-11-20,3,Password and account,18,37,60,1
+B-0468,Before,2026-11-21,3,VPN / Citrix,18,38,60,1
+B-0469,Before,2026-11-22,3,Password and account,12,37,60,1
+B-0470,Before,2026-11-23,4,TowsonChart login,12,38,60,1
+B-0471,Before,2026-11-24,4,Prescription authorization,18,38,60,1
+B-0472,Before,2026-11-25,4,Password and account,18,37,60,1
+B-0473,Before,2026-11-26,4,TowsonChart login,18,37,60,1
+B-0474,Before,2026-11-27,4,Multifactor authentication,12,37,60,1
+B-0475,Before,2026-11-28,4,Password and account,12,37,60,1
+B-0476,Before,2026-11-29,4,VPN / Citrix,18,38,60,1
+B-0477,Before,2026-11-02,1,System access,18,37,60,1
+B-0478,Before,2026-11-03,1,System access,18,38,60,1
+B-0479,Before,2026-11-04,1,System access,12,37,60,1
+B-0480,Before,2026-11-05,1,System access,18,38,60,1
+B-0481,Before,2026-11-06,1,Password and account,12,38,60,1
+B-0482,Before,2026-11-07,1,Password and account,18,38,60,1
+B-0483,Before,2026-11-08,1,Prescription authorization,12,38,60,1
+B-0484,Before,2026-11-09,2,TowsonChart login,18,38,60,1
+B-0485,Before,2026-11-10,2,VPN / Citrix,12,37,60,1
+B-0486,Before,2026-11-11,2,Password and account,12,38,60,1
+B-0487,Before,2026-11-12,2,Multifactor authentication,18,37,60,1
+B-0488,Before,2026-11-13,2,Prescription authorization,12,75,60,0
+B-0489,Before,2026-11-14,2,Website access,18,38,60,1
+B-0490,Before,2026-11-15,2,TowsonChart login,18,37,60,1
+B-0491,Before,2026-11-16,3,VPN / Citrix,12,37,60,1
+B-0492,Before,2026-11-17,3,Multifactor authentication,12,75,60,0
+B-0493,Before,2026-11-18,3,Password and account,18,38,60,1
+B-0494,Before,2026-11-19,3,TowsonChart login,18,37,60,1
+B-0495,Before,2026-11-20,3,Password and account,12,38,60,1
+B-0496,Before,2026-11-21,3,Multifactor authentication,18,37,60,1
+B-0497,Before,2026-11-22,3,TowsonChart login,18,38,60,1
+B-0498,Before,2026-11-23,4,Multifactor authentication,18,38,60,1
+B-0499,Before,2026-11-24,4,Password and account,12,37,60,1
+B-0500,Before,2026-11-25,4,TowsonChart login,12,37,60,1
+B-0501,Before,2026-11-26,4,Prescription authorization,12,37,60,1
+B-0502,Before,2026-11-27,4,VPN / Citrix,18,75,60,0
+B-0503,Before,2026-11-28,4,VPN / Citrix,12,38,60,1
+B-0504,Before,2026-11-29,4,Password and account,18,37,60,1
+B-0505,Before,2026-11-02,1,TowsonChart login,18,37,60,1
+B-0506,Before,2026-11-03,1,Password and account,12,38,60,1
+B-0507,Before,2026-11-04,1,VPN / Citrix,12,38,60,1
+B-0508,Before,2026-11-05,1,Password and account,12,37,60,1
+B-0509,Before,2026-11-06,1,TowsonChart login,12,38,60,1
+B-0510,Before,2026-11-07,1,TowsonChart login,12,38,60,1
+B-0511,Before,2026-11-08,1,System access,18,37,60,1
+B-0512,Before,2026-11-09,2,TowsonChart login,18,75,60,0
+B-0513,Before,2026-11-10,2,TowsonChart login,12,37,60,1
+B-0514,Before,2026-11-11,2,TowsonChart login,12,38,60,1
+B-0515,Before,2026-11-12,2,Password and account,12,37,60,1
+B-0516,Before,2026-11-13,2,Password and account,12,75,60,0
+B-0517,Before,2026-11-14,2,Multifactor authentication,18,37,60,1
+B-0518,Before,2026-11-15,2,Password and account,12,37,60,1
+B-0519,Before,2026-11-16,3,TowsonChart login,12,75,60,0
+B-0520,Before,2026-11-17,3,Password and account,18,37,60,1
+B-0521,Before,2026-11-18,3,Website access,18,38,60,1
+B-0522,Before,2026-11-19,3,System access,12,38,60,1
+B-0523,Before,2026-11-20,3,Prescription authorization,12,37,60,1
+B-0524,Before,2026-11-21,3,TowsonChart login,18,37,60,1
+B-0525,Before,2026-11-22,3,TowsonChart login,12,37,60,1
+B-0526,Before,2026-11-23,4,Password and account,18,75,60,0
+B-0527,Before,2026-11-24,4,Prescription authorization,18,75,60,0
+B-0528,Before,2026-11-25,4,TowsonChart login,18,37,60,1
+B-0529,Before,2026-11-26,4,Password and account,12,75,60,0
+B-0530,Before,2026-11-27,4,Website access,12,37,60,1
+B-0531,Before,2026-11-28,4,Website access,18,38,60,1
+B-0532,Before,2026-11-29,4,VPN / Citrix,18,37,60,1
+B-0533,Before,2026-11-02,1,System access,18,75,60,0
+B-0534,Before,2026-11-03,1,VPN / Citrix,18,37,60,1
+B-0535,Before,2026-11-04,1,Password and account,18,38,60,1
+B-0536,Before,2026-11-05,1,Website access,18,38,60,1
+B-0537,Before,2026-11-06,1,VPN / Citrix,12,38,60,1
+B-0538,Before,2026-11-07,1,TowsonChart login,18,37,60,1
+B-0539,Before,2026-11-08,1,Multifactor authentication,12,38,60,1
+B-0540,Before,2026-11-09,2,Website access,18,75,60,0
+B-0541,Before,2026-11-10,2,TowsonChart login,18,37,60,1
+B-0542,Before,2026-11-11,2,Password and account,18,37,60,1
+B-0543,Before,2026-11-12,2,Password and account,18,75,60,0
+B-0544,Before,2026-11-13,2,TowsonChart login,18,37,60,1
+B-0545,Before,2026-11-14,2,Password and account,12,38,60,1
+B-0546,Before,2026-11-15,2,Multifactor authentication,12,37,60,1
+B-0547,Before,2026-11-16,3,Password and account,18,37,60,1
+B-0548,Before,2026-11-17,3,Password and account,12,75,60,0
+B-0549,Before,2026-11-18,3,VPN / Citrix,18,37,60,1
+B-0550,Before,2026-11-19,3,Prescription authorization,18,37,60,1
+B-0551,Before,2026-11-20,3,Multifactor authentication,12,37,60,1
+B-0552,Before,2026-11-21,3,TowsonChart login,18,75,60,0
+B-0553,Before,2026-11-22,3,TowsonChart login,12,37,60,1
+B-0554,Before,2026-11-23,4,System access,18,38,60,1
+B-0555,Before,2026-11-24,4,Password and account,12,37,60,1
+B-0556,Before,2026-11-25,4,Password and account,18,38,60,1
+B-0557,Before,2026-11-26,4,TowsonChart login,18,38,60,1
+B-0558,Before,2026-11-27,4,System access,18,38,60,1
+B-0559,Before,2026-11-28,4,Password and account,12,37,60,1
+B-0560,Before,2026-11-29,4,Password and account,12,38,60,1
+B-0561,Before,2026-11-02,1,VPN / Citrix,18,37,60,1
+B-0562,Before,2026-11-03,1,Prescription authorization,12,37,60,1
+B-0563,Before,2026-11-04,1,Password and account,12,38,60,1
+B-0564,Before,2026-11-05,1,System access,12,37,60,1
+B-0565,Before,2026-11-06,1,System access,12,37,60,1
+B-0566,Before,2026-11-07,1,Prescription authorization,18,75,60,0
+B-0567,Before,2026-11-08,1,Multifactor authentication,18,37,60,1
+B-0568,Before,2026-11-09,2,Password and account,12,37,60,1
+B-0569,Before,2026-11-10,2,TowsonChart login,12,38,60,1
+B-0570,Before,2026-11-11,2,Password and account,18,38,60,1
+B-0571,Before,2026-11-12,2,Password and account,12,38,60,1
+B-0572,Before,2026-11-13,2,Password and account,12,37,60,1
+B-0573,Before,2026-11-14,2,Prescription authorization,12,38,60,1
+B-0574,Before,2026-11-15,2,System access,12,75,60,0
+B-0575,Before,2026-11-16,3,Password and account,12,38,60,1
+B-0576,Before,2026-11-17,3,Password and account,18,37,60,1
+B-0577,Before,2026-11-18,3,Prescription authorization,18,37,60,1
+B-0578,Before,2026-11-19,3,Password and account,12,37,60,1
+B-0579,Before,2026-11-20,3,Password and account,12,38,60,1
+B-0580,Before,2026-11-21,3,TowsonChart login,18,37,60,1
+B-0581,Before,2026-11-22,3,Prescription authorization,18,75,60,0
+B-0582,Before,2026-11-23,4,Password and account,12,75,60,0
+B-0583,Before,2026-11-24,4,System access,12,75,60,0
+B-0584,Before,2026-11-25,4,TowsonChart login,18,75,60,0
+B-0585,Before,2026-11-26,4,Multifactor authentication,12,37,60,1
+B-0586,Before,2026-11-27,4,System access,18,37,60,1
+B-0587,Before,2026-11-28,4,VPN / Citrix,18,38,60,1
+B-0588,Before,2026-11-29,4,Password and account,18,75,60,0
+B-0589,Before,2026-11-02,1,TowsonChart login,12,38,60,1
+B-0590,Before,2026-11-03,1,Website access,12,38,60,1
+B-0591,Before,2026-11-04,1,Multifactor authentication,12,38,60,1
+B-0592,Before,2026-11-05,1,TowsonChart login,12,75,60,0
+B-0593,Before,2026-11-06,1,VPN / Citrix,12,38,60,1
+B-0594,Before,2026-11-07,1,Multifactor authentication,18,37,60,1
+B-0595,Before,2026-11-08,1,Multifactor authentication,12,75,60,0
+B-0596,Before,2026-11-09,2,VPN / Citrix,12,38,60,1
+B-0597,Before,2026-11-10,2,Multifactor authentication,12,37,60,1
+B-0598,Before,2026-11-11,2,Password and account,12,38,60,1
+B-0599,Before,2026-11-12,2,Password and account,18,38,60,1
+B-0600,Before,2026-11-13,2,Multifactor authentication,12,37,60,1
+B-0601,Before,2026-11-14,2,Website access,18,75,60,0
+B-0602,Before,2026-11-15,2,Password and account,18,38,60,1
+B-0603,Before,2026-11-16,3,Password and account,12,37,60,1
+B-0604,Before,2026-11-17,3,Prescription authorization,18,37,60,1
+B-0605,Before,2026-11-18,3,TowsonChart login,12,38,60,1
+B-0606,Before,2026-11-19,3,TowsonChart login,12,37,60,1
+B-0607,Before,2026-11-20,3,Password and account,18,37,60,1
+B-0608,Before,2026-11-21,3,Website access,12,38,60,1
+B-0609,Before,2026-11-22,3,Website access,18,38,60,1
+B-0610,Before,2026-11-23,4,Password and account,18,38,60,1
+B-0611,Before,2026-11-24,4,VPN / Citrix,12,75,60,0
+B-0612,Before,2026-11-25,4,Password and account,12,75,60,0
+B-0613,Before,2026-11-26,4,Password and account,18,37,60,1
+B-0614,Before,2026-11-27,4,Website access,12,37,60,1
+B-0615,Before,2026-11-28,4,Multifactor authentication,18,37,60,1
+B-0616,Before,2026-11-29,4,Multifactor authentication,12,37,60,1
+B-0617,Before,2026-11-02,1,Website access,18,38,60,1
+B-0618,Before,2026-11-03,1,Prescription authorization,12,38,60,1
+B-0619,Before,2026-11-04,1,Password and account,12,75,60,0
+B-0620,Before,2026-11-05,1,Password and account,18,37,60,1
+B-0621,Before,2026-11-06,1,Multifactor authentication,12,38,60,1
+B-0622,Before,2026-11-07,1,Multifactor authentication,12,37,60,1
+B-0623,Before,2026-11-08,1,Website access,18,38,60,1
+B-0624,Before,2026-11-09,2,Multifactor authentication,18,37,60,1
+B-0625,Before,2026-11-10,2,Password and account,18,75,60,0
+B-0626,Before,2026-11-11,2,TowsonChart login,12,38,60,1
+B-0627,Before,2026-11-12,2,Password and account,12,37,60,1
+B-0628,Before,2026-11-13,2,VPN / Citrix,18,37,60,1
+B-0629,Before,2026-11-14,2,Multifactor authentication,12,38,60,1
+B-0630,Before,2026-11-15,2,System access,12,37,60,1
+B-0631,Before,2026-11-16,3,Password and account,12,37,60,1
+B-0632,Before,2026-11-17,3,Password and account,18,37,60,1
+B-0633,Before,2026-11-18,3,Multifactor authentication,12,38,60,1
+B-0634,Before,2026-11-19,3,Website access,12,37,60,1
+B-0635,Before,2026-11-20,3,System access,18,75,60,0
+B-0636,Before,2026-11-21,3,System access,12,38,60,1
+B-0637,Before,2026-11-22,3,Multifactor authentication,18,38,60,1
+B-0638,Before,2026-11-23,4,Multifactor authentication,12,37,60,1
+B-0639,Before,2026-11-24,4,Website access,18,75,60,0
+B-0640,Before,2026-11-25,4,VPN / Citrix,12,75,60,0
+B-0641,Before,2026-11-26,4,Password and account,18,37,60,1
+B-0642,Before,2026-11-27,4,TowsonChart login,18,37,60,1
+B-0643,Before,2026-11-28,4,VPN / Citrix,18,75,60,0
+B-0644,Before,2026-11-29,4,Multifactor authentication,18,38,60,1
+B-0645,Before,2026-11-02,1,Multifactor authentication,12,38,60,1
+B-0646,Before,2026-11-03,1,Website access,12,37,60,1
+B-0647,Before,2026-11-04,1,Password and account,18,38,60,1
+B-0648,Before,2026-11-05,1,TowsonChart login,18,38,60,1
+B-0649,Before,2026-11-06,1,VPN / Citrix,12,38,60,1
+B-0650,Before,2026-11-07,1,Password and account,18,37,60,1
+B-0651,Before,2026-11-08,1,Multifactor authentication,18,75,60,0
+B-0652,Before,2026-11-09,2,Multifactor authentication,12,37,60,1
+B-0653,Before,2026-11-10,2,Website access,18,75,60,0
+B-0654,Before,2026-11-11,2,Password and account,18,38,60,1
+B-0655,Before,2026-11-12,2,TowsonChart login,18,38,60,1
+B-0656,Before,2026-11-13,2,Prescription authorization,12,75,60,0
+B-0657,Before,2026-11-14,2,TowsonChart login,12,37,60,1
+B-0658,Before,2026-11-15,2,Password and account,12,38,60,1
+B-0659,Before,2026-11-16,3,Website access,12,38,60,1
+B-0660,Before,2026-11-17,3,Password and account,12,37,60,1
+B-0661,Before,2026-11-18,3,VPN / Citrix,18,37,60,1
+B-0662,Before,2026-11-19,3,Website access,12,37,60,1
+B-0663,Before,2026-11-20,3,Password and account,12,38,60,1
+B-0664,Before,2026-11-21,3,Multifactor authentication,12,75,60,0
+B-0665,Before,2026-11-22,3,VPN / Citrix,12,37,60,1
+B-0666,Before,2026-11-23,4,System access,18,38,60,1
+B-0667,Before,2026-11-24,4,Password and account,12,38,60,1
+B-0668,Before,2026-11-25,4,Password and account,12,38,60,1
+B-0669,Before,2026-11-26,4,Prescription authorization,12,37,60,1
+B-0670,Before,2026-11-27,4,Password and account,18,37,60,1
+B-0671,Before,2026-11-28,4,Multifactor authentication,12,38,60,1
+B-0672,Before,2026-11-29,4,VPN / Citrix,18,37,60,1
+B-0673,Before,2026-11-02,1,Password and account,12,37,60,1
+B-0674,Before,2026-11-03,1,Prescription authorization,18,37,60,1
+B-0675,Before,2026-11-04,1,Multifactor authentication,12,37,60,1
+B-0676,Before,2026-11-05,1,TowsonChart login,12,37,60,1
+B-0677,Before,2026-11-06,1,Password and account,12,75,60,0
+B-0678,Before,2026-11-07,1,Password and account,18,75,60,0
+B-0679,Before,2026-11-08,1,Website access,12,38,60,1
+B-0680,Before,2026-11-09,2,VPN / Citrix,18,37,60,1
+B-0681,Before,2026-11-10,2,Password and account,12,38,60,1
+B-0682,Before,2026-11-11,2,System access,12,75,60,0
+B-0683,Before,2026-11-12,2,Password and account,12,38,60,1
+B-0684,Before,2026-11-13,2,Prescription authorization,12,38,60,1
+B-0685,Before,2026-11-14,2,System access,12,38,60,1
+B-0686,Before,2026-11-15,2,VPN / Citrix,18,37,60,1
+B-0687,Before,2026-11-16,3,Prescription authorization,18,37,60,1
+B-0688,Before,2026-11-17,3,Password and account,18,37,60,1
+B-0689,Before,2026-11-18,3,Password and account,18,75,60,0
+B-0690,Before,2026-11-19,3,TowsonChart login,18,38,60,1
+B-0691,Before,2026-11-20,3,TowsonChart login,12,38,60,1
+B-0692,Before,2026-11-21,3,Password and account,18,38,60,1
+B-0693,Before,2026-11-22,3,Password and account,12,37,60,1
+B-0694,Before,2026-11-23,4,VPN / Citrix,18,38,60,1
+B-0695,Before,2026-11-24,4,VPN / Citrix,18,37,60,1
+B-0696,Before,2026-11-25,4,VPN / Citrix,18,75,60,0
+B-0697,Before,2026-11-26,4,Password and account,12,37,60,1
+B-0698,Before,2026-11-27,4,TowsonChart login,18,75,60,0
+B-0699,Before,2026-11-28,4,TowsonChart login,12,75,60,0
+B-0700,Before,2026-11-29,4,System access,12,37,60,1
+B-0701,Before,2026-11-02,1,TowsonChart login,12,38,60,1
+B-0702,Before,2026-11-03,1,TowsonChart login,12,37,60,1
+B-0703,Before,2026-11-04,1,VPN / Citrix,18,38,60,1
+B-0704,Before,2026-11-05,1,Prescription authorization,12,38,60,1
+B-0705,Before,2026-11-06,1,Password and account,18,75,60,0
+B-0706,Before,2026-11-07,1,Password and account,18,38,60,1
+B-0707,Before,2026-11-08,1,TowsonChart login,12,38,60,1
+B-0708,Before,2026-11-09,2,VPN / Citrix,12,38,60,1
+B-0709,Before,2026-11-10,2,Password and account,18,38,60,1
+B-0710,Before,2026-11-11,2,Multifactor authentication,12,75,60,0
+B-0711,Before,2026-11-12,2,Multifactor authentication,18,38,60,1
+B-0712,Before,2026-11-13,2,Multifactor authentication,12,75,60,0
+B-0713,Before,2026-11-14,2,Password and account,12,37,60,1
+B-0714,Before,2026-11-15,2,System access,12,38,60,1
+B-0715,Before,2026-11-16,3,Password and account,18,37,60,1
+B-0716,Before,2026-11-17,3,System access,12,75,60,0
+B-0717,Before,2026-11-18,3,VPN / Citrix,12,38,60,1
+B-0718,Before,2026-11-19,3,Password and account,18,37,60,1
+B-0719,Before,2026-11-20,3,Password and account,12,37,60,1
+B-0720,Before,2026-11-21,3,Multifactor authentication,18,75,60,0
+B-0721,Before,2026-11-22,3,VPN / Citrix,12,38,60,1
+B-0722,Before,2026-11-23,4,TowsonChart login,12,75,60,0
+B-0723,Before,2026-11-24,4,Website access,18,38,60,1
+B-0724,Before,2026-11-25,4,Password and account,12,37,60,1
+B-0725,Before,2026-11-26,4,Website access,18,37,60,1
+B-0726,Before,2026-11-27,4,Password and account,12,37,60,1
+B-0727,Before,2026-11-28,4,VPN / Citrix,18,38,60,1
+B-0728,Before,2026-11-29,4,VPN / Citrix,12,75,60,0
+B-0729,Before,2026-11-02,1,Password and account,18,37,60,1
+B-0730,Before,2026-11-03,1,Password and account,18,75,60,0
+B-0731,Before,2026-11-04,1,Prescription authorization,12,38,60,1
+B-0732,Before,2026-11-05,1,System access,12,38,60,1
+B-0733,Before,2026-11-06,1,Password and account,18,37,60,1
+B-0734,Before,2026-11-07,1,Multifactor authentication,18,38,60,1
+B-0735,Before,2026-11-08,1,Multifactor authentication,18,38,60,1
+B-0736,Before,2026-11-09,2,Password and account,18,38,60,1
+B-0737,Before,2026-11-10,2,TowsonChart login,18,37,60,1
+B-0738,Before,2026-11-11,2,System access,12,38,60,1
+B-0739,Before,2026-11-12,2,Password and account,12,37,60,1
+B-0740,Before,2026-11-13,2,Password and account,18,37,60,1
+B-0741,Before,2026-11-14,2,Password and account,18,38,60,1
+B-0742,Before,2026-11-15,2,TowsonChart login,18,37,60,1
+B-0743,Before,2026-11-16,3,Multifactor authentication,12,37,60,1
+B-0744,Before,2026-11-17,3,TowsonChart login,18,38,60,1
+B-0745,Before,2026-11-18,3,Website access,18,38,60,1
+B-0746,Before,2026-11-19,3,Prescription authorization,12,38,60,1
+B-0747,Before,2026-11-20,3,VPN / Citrix,12,75,60,0
+B-0748,Before,2026-11-21,3,Website access,12,75,60,0
+B-0749,Before,2026-11-22,3,TowsonChart login,18,37,60,1
+B-0750,Before,2026-11-23,4,System access,18,38,60,1
+B-0751,Before,2026-11-24,4,Password and account,18,75,60,0
+B-0752,Before,2026-11-25,4,VPN / Citrix,18,37,60,1
+B-0753,Before,2026-11-26,4,Prescription authorization,12,75,60,0
+B-0754,Before,2026-11-27,4,System access,12,37,60,1
+B-0755,Before,2026-11-28,4,Website access,18,38,60,1
+B-0756,Before,2026-11-29,4,TowsonChart login,12,37,60,1
+B-0757,Before,2026-11-02,1,Multifactor authentication,18,38,60,1
+B-0758,Before,2026-11-03,1,Multifactor authentication,12,75,60,0
+B-0759,Before,2026-11-04,1,Website access,12,38,60,1
+B-0760,Before,2026-11-05,1,Password and account,12,37,60,1
+B-0761,Before,2026-11-06,1,Multifactor authentication,12,38,60,1
+B-0762,Before,2026-11-07,1,Multifactor authentication,12,75,60,0
+B-0763,Before,2026-11-08,1,VPN / Citrix,18,37,60,1
+B-0764,Before,2026-11-09,2,Password and account,18,37,60,1
+B-0765,Before,2026-11-10,2,Password and account,12,75,60,0
+B-0766,Before,2026-11-11,2,Multifactor authentication,12,37,60,1
+B-0767,Before,2026-11-12,2,Password and account,12,37,60,1
+B-0768,Before,2026-11-13,2,Multifactor authentication,18,38,60,1
+B-0769,Before,2026-11-14,2,System access,12,38,60,1
+B-0770,Before,2026-11-15,2,Password and account,12,37,60,1
+B-0771,Before,2026-11-16,3,Prescription authorization,18,38,60,1
+B-0772,Before,2026-11-17,3,Website access,18,37,60,1
+B-0773,Before,2026-11-18,3,Password and account,18,38,60,1
+B-0774,Before,2026-11-19,3,Password and account,18,75,60,0
+B-0775,Before,2026-11-20,3,Password and account,12,38,60,1
+B-0776,Before,2026-11-21,3,TowsonChart login,18,37,60,1
+B-0777,Before,2026-11-22,3,TowsonChart login,12,37,60,1
+B-0778,Before,2026-11-23,4,System access,12,38,60,1
+B-0779,Before,2026-11-24,4,Password and account,18,38,60,1
+B-0780,Before,2026-11-25,4,Multifactor authentication,12,37,60,1
+B-0781,Before,2026-11-26,4,TowsonChart login,12,75,60,0
+B-0782,Before,2026-11-27,4,Multifactor authentication,12,38,60,1
+B-0783,Before,2026-11-28,4,Password and account,18,38,60,1
+B-0784,Before,2026-11-29,4,Multifactor authentication,12,38,60,1
+B-0785,Before,2026-11-02,1,Multifactor authentication,18,38,60,1
+B-0786,Before,2026-11-03,1,Password and account,18,37,60,1
+B-0787,Before,2026-11-04,1,System access,18,37,60,1
+B-0788,Before,2026-11-05,1,TowsonChart login,18,38,60,1
+B-0789,Before,2026-11-06,1,Website access,12,38,60,1
+B-0790,Before,2026-11-07,1,Prescription authorization,12,38,60,1
+B-0791,Before,2026-11-08,1,Website access,12,38,60,1
+B-0792,Before,2026-11-09,2,System access,18,38,60,1
+B-0793,Before,2026-11-10,2,Prescription authorization,12,37,60,1
+B-0794,Before,2026-11-11,2,TowsonChart login,18,38,60,1
+B-0795,Before,2026-11-12,2,VPN / Citrix,12,37,60,1
+B-0796,Before,2026-11-13,2,Password and account,18,38,60,1
+B-0797,Before,2026-11-14,2,Multifactor authentication,18,37,60,1
+B-0798,Before,2026-11-15,2,Password and account,12,38,60,1
+B-0799,Before,2026-11-16,3,System access,12,37,60,1
+B-0800,Before,2026-11-17,3,Multifactor authentication,12,37,60,1
+B-0801,Before,2026-11-18,3,Prescription authorization,12,75,60,0
+B-0802,Before,2026-11-19,3,System access,18,37,60,1
+B-0803,Before,2026-11-20,3,System access,18,38,60,1
+B-0804,Before,2026-11-21,3,Password and account,18,38,60,1
+B-0805,Before,2026-11-22,3,Website access,18,38,60,1
+B-0806,Before,2026-11-23,4,Password and account,18,37,60,1
+B-0807,Before,2026-11-24,4,TowsonChart login,12,38,60,1
+B-0808,Before,2026-11-25,4,Prescription authorization,18,75,60,0
+B-0809,Before,2026-11-26,4,Prescription authorization,12,75,60,0
+B-0810,Before,2026-11-27,4,Prescription authorization,18,37,60,1
+B-0811,Before,2026-11-28,4,VPN / Citrix,12,38,60,1
+B-0812,Before,2026-11-29,4,System access,12,37,60,1
+B-0813,Before,2026-11-02,1,Website access,12,75,60,0
+B-0814,Before,2026-11-03,1,System access,12,38,60,1
+B-0815,Before,2026-11-04,1,Prescription authorization,18,75,60,0
+B-0816,Before,2026-11-05,1,VPN / Citrix,18,37,60,1
+B-0817,Before,2026-11-06,1,Password and account,18,38,60,1
+B-0818,Before,2026-11-07,1,System access,12,38,60,1
+B-0819,Before,2026-11-08,1,Website access,18,38,60,1
+B-0820,Before,2026-11-09,2,Password and account,18,38,60,1
+B-0821,Before,2026-11-10,2,Multifactor authentication,18,38,60,1
+B-0822,Before,2026-11-11,2,Password and account,18,38,60,1
+B-0823,Before,2026-11-12,2,Multifactor authentication,12,37,60,1
+B-0824,Before,2026-11-13,2,TowsonChart login,12,38,60,1
+B-0825,Before,2026-11-14,2,Prescription authorization,12,37,60,1
+B-0826,Before,2026-11-15,2,TowsonChart login,12,37,60,1
+B-0827,Before,2026-11-16,3,TowsonChart login,12,37,60,1
+B-0828,Before,2026-11-17,3,Password and account,18,75,60,0
+B-0829,Before,2026-11-18,3,Multifactor authentication,12,37,60,1
+B-0830,Before,2026-11-19,3,Prescription authorization,18,75,60,0
+B-0831,Before,2026-11-20,3,VPN / Citrix,12,38,60,1
+B-0832,Before,2026-11-21,3,System access,12,75,60,0
+B-0833,Before,2026-11-22,3,Prescription authorization,18,37,60,1
+B-0834,Before,2026-11-23,4,VPN / Citrix,18,75,60,0
+B-0835,Before,2026-11-24,4,Password and account,18,38,60,1
+B-0836,Before,2026-11-25,4,Password and account,12,38,60,1
+B-0837,Before,2026-11-26,4,Password and account,18,75,60,0
+B-0838,Before,2026-11-27,4,System access,12,38,60,1
+B-0839,Before,2026-11-28,4,Password and account,12,38,60,1
+B-0840,Before,2026-11-29,4,Multifactor authentication,12,75,60,0
+B-0841,Before,2026-11-02,1,Multifactor authentication,12,37,60,1
+B-0842,Before,2026-11-03,1,Password and account,12,38,60,1
+B-0843,Before,2026-11-04,1,Website access,12,37,60,1
+B-0844,Before,2026-11-05,1,Prescription authorization,18,37,60,1
+B-0845,Before,2026-11-06,1,TowsonChart login,12,37,60,1
+B-0846,Before,2026-11-07,1,Multifactor authentication,12,75,60,0
+B-0847,Before,2026-11-08,1,TowsonChart login,18,75,60,0
+B-0848,Before,2026-11-09,2,Multifactor authentication,18,38,60,1
+B-0849,Before,2026-11-10,2,System access,12,37,60,1
+B-0850,Before,2026-11-11,2,Password and account,12,37,60,1
+B-0851,Before,2026-11-12,2,Multifactor authentication,18,38,60,1
+B-0852,Before,2026-11-13,2,Prescription authorization,12,75,60,0
+B-0853,Before,2026-11-14,2,System access,12,38,60,1
+B-0854,Before,2026-11-15,2,Password and account,12,38,60,1
+B-0855,Before,2026-11-16,3,Prescription authorization,18,38,60,1
+B-0856,Before,2026-11-17,3,Password and account,18,75,60,0
+B-0857,Before,2026-11-18,3,Password and account,12,37,60,1
+B-0858,Before,2026-11-19,3,TowsonChart login,18,37,60,1
+B-0859,Before,2026-11-20,3,VPN / Citrix,18,37,60,1
+B-0860,Before,2026-11-21,3,TowsonChart login,18,38,60,1
+B-0861,Before,2026-11-22,3,Multifactor authentication,12,37,60,1
+B-0862,Before,2026-11-23,4,VPN / Citrix,12,37,60,1
+B-0863,Before,2026-11-24,4,Password and account,18,38,60,1
+B-0864,Before,2026-11-25,4,TowsonChart login,18,38,60,1
+B-0865,Before,2026-11-26,4,System access,18,75,60,0
+B-0866,Before,2026-11-27,4,Multifactor authentication,18,75,60,0
+B-0867,Before,2026-11-28,4,Password and account,18,38,60,1
+B-0868,Before,2026-11-29,4,Password and account,18,38,60,1
+B-0869,Before,2026-11-02,1,Password and account,12,38,60,1
+B-0870,Before,2026-11-03,1,TowsonChart login,12,37,60,1
+B-0871,Before,2026-11-04,1,TowsonChart login,18,75,60,0
+B-0872,Before,2026-11-05,1,System access,12,37,60,1
+B-0873,Before,2026-11-06,1,Prescription authorization,18,38,60,1
+B-0874,Before,2026-11-07,1,Website access,12,38,60,1
+B-0875,Before,2026-11-08,1,Password and account,12,37,60,1
+B-0876,Before,2026-11-09,2,Password and account,12,75,60,0
+B-0877,Before,2026-11-10,2,System access,12,38,60,1
+B-0878,Before,2026-11-11,2,System access,12,38,60,1
+B-0879,Before,2026-11-12,2,Website access,18,38,60,1
+B-0880,Before,2026-11-13,2,TowsonChart login,18,75,60,0
+B-0881,Before,2026-11-14,2,VPN / Citrix,18,38,60,1
+B-0882,Before,2026-11-15,2,Password and account,18,75,60,0
+B-0883,Before,2026-11-16,3,Multifactor authentication,12,38,60,1
+B-0884,Before,2026-11-17,3,VPN / Citrix,12,37,60,1
+B-0885,Before,2026-11-18,3,VPN / Citrix,12,37,60,1
+B-0886,Before,2026-11-19,3,Password and account,18,38,60,1
+B-0887,Before,2026-11-20,3,TowsonChart login,12,37,60,1
+B-0888,Before,2026-11-21,3,TowsonChart login,12,37,60,1
+B-0889,Before,2026-11-22,3,Password and account,18,38,60,1
+B-0890,Before,2026-11-23,4,Prescription authorization,18,37,60,1
+B-0891,Before,2026-11-24,4,System access,12,38,60,1
+B-0892,Before,2026-11-25,4,Multifactor authentication,18,38,60,1
+B-0893,Before,2026-11-26,4,Password and account,12,75,60,0
+B-0894,Before,2026-11-27,4,Website access,12,37,60,1
+B-0895,Before,2026-11-28,4,Multifactor authentication,12,75,60,0
+B-0896,Before,2026-11-29,4,Password and account,12,37,60,1
+B-0897,Before,2026-11-02,1,VPN / Citrix,12,38,60,1
+B-0898,Before,2026-11-03,1,VPN / Citrix,12,38,60,1
+B-0899,Before,2026-11-04,1,Prescription authorization,12,37,60,1
+B-0900,Before,2026-11-05,1,Password and account,18,38,60,1
+B-0901,Before,2026-11-06,1,VPN / Citrix,18,37,60,1
+B-0902,Before,2026-11-07,1,Password and account,18,37,60,1
+B-0903,Before,2026-11-08,1,TowsonChart login,12,38,60,1
+B-0904,Before,2026-11-09,2,TowsonChart login,18,37,60,1
+B-0905,Before,2026-11-10,2,Password and account,12,37,60,1
+B-0906,Before,2026-11-11,2,TowsonChart login,18,38,60,1
+B-0907,Before,2026-11-12,2,Website access,12,38,60,1
+B-0908,Before,2026-11-13,2,VPN / Citrix,18,75,60,0
+B-0909,Before,2026-11-14,2,TowsonChart login,12,38,60,1
+B-0910,Before,2026-11-15,2,Prescription authorization,18,38,60,1
+B-0911,Before,2026-11-16,3,Prescription authorization,12,37,60,1
+B-0912,Before,2026-11-17,3,Password and account,12,38,60,1
+B-0913,Before,2026-11-18,3,Website access,12,37,60,1
+B-0914,Before,2026-11-19,3,Prescription authorization,12,75,60,0
+B-0915,Before,2026-11-20,3,Website access,18,37,60,1
+B-0916,Before,2026-11-21,3,Password and account,12,37,60,1
+B-0917,Before,2026-11-22,3,Password and account,12,75,60,0
+B-0918,Before,2026-11-23,4,System access,18,38,60,1
+B-0919,Before,2026-11-24,4,Password and account,12,38,60,1
+B-0920,Before,2026-11-25,4,VPN / Citrix,12,37,60,1
+B-0921,Before,2026-11-26,4,Password and account,18,37,60,1
+B-0922,Before,2026-11-27,4,Password and account,18,37,60,1
+B-0923,Before,2026-11-28,4,VPN / Citrix,12,75,60,0
+B-0924,Before,2026-11-29,4,Password and account,18,37,60,1
+B-0925,Before,2026-11-02,1,Multifactor authentication,18,38,60,1
+B-0926,Before,2026-11-03,1,TowsonChart login,18,37,60,1
+B-0927,Before,2026-11-04,1,Website access,18,37,60,1
+B-0928,Before,2026-11-05,1,Website access,18,37,60,1
+B-0929,Before,2026-11-06,1,VPN / Citrix,12,38,60,1
+B-0930,Before,2026-11-07,1,VPN / Citrix,12,75,60,0
+B-0931,Before,2026-11-08,1,Website access,12,75,60,0
+B-0932,Before,2026-11-09,2,TowsonChart login,12,38,60,1
+B-0933,Before,2026-11-10,2,Multifactor authentication,18,37,60,1
+B-0934,Before,2026-11-11,2,Password and account,12,38,60,1
+B-0935,Before,2026-11-12,2,TowsonChart login,18,37,60,1
+B-0936,Before,2026-11-13,2,Password and account,12,38,60,1
+B-0937,Before,2026-11-14,2,Multifactor authentication,18,37,60,1
+B-0938,Before,2026-11-15,2,TowsonChart login,18,75,60,0
+B-0939,Before,2026-11-16,3,System access,18,37,60,1
+B-0940,Before,2026-11-17,3,Password and account,18,75,60,0
+B-0941,Before,2026-11-18,3,System access,18,38,60,1
+B-0942,Before,2026-11-19,3,Password and account,12,38,60,1
+B-0943,Before,2026-11-20,3,Multifactor authentication,18,38,60,1
+B-0944,Before,2026-11-21,3,TowsonChart login,18,38,60,1
+B-0945,Before,2026-11-22,3,Website access,12,38,60,1
+B-0946,Before,2026-11-23,4,TowsonChart login,18,38,60,1
+B-0947,Before,2026-11-24,4,Password and account,12,37,60,1
+B-0948,Before,2026-11-25,4,TowsonChart login,12,38,60,1
+B-0949,Before,2026-11-26,4,Password and account,18,37,60,1
+B-0950,Before,2026-11-27,4,Prescription authorization,12,38,60,1
+B-0951,Before,2026-11-28,4,TowsonChart login,12,75,60,0
+B-0952,Before,2026-11-29,4,System access,12,38,60,1
+B-0953,Before,2026-11-02,1,Password and account,18,37,60,1
+B-0954,Before,2026-11-03,1,Password and account,18,37,60,1
+B-0955,Before,2026-11-04,1,Prescription authorization,18,38,60,1
+B-0956,Before,2026-11-05,1,TowsonChart login,18,37,60,1
+B-0957,Before,2026-11-06,1,Prescription authorization,12,37,60,1
+B-0958,Before,2026-11-07,1,VPN / Citrix,18,37,60,1
+B-0959,Before,2026-11-08,1,Password and account,18,38,60,1
+B-0960,Before,2026-11-09,2,System access,18,37,60,1
+B-0961,Before,2026-11-10,2,System access,12,75,60,0
+B-0962,Before,2026-11-11,2,Password and account,18,75,60,0
+B-0963,Before,2026-11-12,2,Website access,18,75,60,0
+B-0964,Before,2026-11-13,2,System access,12,75,60,0
+B-0965,Before,2026-11-14,2,Password and account,12,37,60,1
+B-0966,Before,2026-11-15,2,Multifactor authentication,18,38,60,1
+B-0967,Before,2026-11-16,3,TowsonChart login,18,37,60,1
+B-0968,Before,2026-11-17,3,Password and account,12,75,60,0
+B-0969,Before,2026-11-18,3,TowsonChart login,12,37,60,1
+B-0970,Before,2026-11-19,3,Prescription authorization,18,38,60,1
+B-0971,Before,2026-11-20,3,VPN / Citrix,12,38,60,1
+B-0972,Before,2026-11-21,3,VPN / Citrix,12,75,60,0
+B-0973,Before,2026-11-22,3,System access,18,38,60,1
+B-0974,Before,2026-11-23,4,Password and account,12,38,60,1
+B-0975,Before,2026-11-24,4,Multifactor authentication,12,37,60,1
+B-0976,Before,2026-11-25,4,Password and account,18,37,60,1
+B-0977,Before,2026-11-26,4,Multifactor authentication,12,37,60,1
+B-0978,Before,2026-11-27,4,Multifactor authentication,12,37,60,1
+B-0979,Before,2026-11-28,4,Password and account,12,37,60,1
+B-0980,Before,2026-11-29,4,Password and account,12,37,60,1
+B-0981,Before,2026-11-02,1,Password and account,18,37,60,1
+B-0982,Before,2026-11-03,1,Password and account,18,38,60,1
+B-0983,Before,2026-11-04,1,Password and account,12,37,60,1
+B-0984,Before,2026-11-05,1,TowsonChart login,18,38,60,1
+B-0985,Before,2026-11-06,1,Multifactor authentication,18,37,60,1
+B-0986,Before,2026-11-07,1,Password and account,12,75,60,0
+B-0987,Before,2026-11-08,1,Multifactor authentication,18,38,60,1
+B-0988,Before,2026-11-09,2,Website access,12,37,60,1
+B-0989,Before,2026-11-10,2,System access,12,37,60,1
+B-0990,Before,2026-11-11,2,VPN / Citrix,18,38,60,1
+B-0991,Before,2026-11-12,2,Password and account,18,37,60,1
+B-0992,Before,2026-11-13,2,System access,18,38,60,1
+B-0993,Before,2026-11-14,2,Password and account,12,38,60,1
+B-0994,Before,2026-11-15,2,Password and account,12,75,60,0
+B-0995,Before,2026-11-16,3,Password and account,18,38,60,1
+B-0996,Before,2026-11-17,3,Password and account,18,38,60,1
+B-0997,Before,2026-11-18,3,System access,18,37,60,1
+B-0998,Before,2026-11-19,3,Password and account,18,37,60,1
+B-0999,Before,2026-11-20,3,Password and account,12,38,60,1
+B-1000,Before,2026-11-21,3,VPN / Citrix,18,38,60,1
+A-0001,After,2026-11-02,1,TowsonChart login,11,26,60,1
+A-0002,After,2026-11-03,1,Multifactor authentication,11,27,60,1
+A-0003,After,2026-11-04,1,Password and account,5,26,60,1
+A-0004,After,2026-11-05,1,System access,5,26,60,1
+A-0005,After,2026-11-06,1,TowsonChart login,5,26,60,1
+A-0006,After,2026-11-07,1,Prescription authorization,5,26,60,1
+A-0007,After,2026-11-08,1,VPN / Citrix,11,26,60,1
+A-0008,After,2026-11-09,2,TowsonChart login,5,26,60,1
+A-0009,After,2026-11-10,2,Password and account,5,26,60,1
+A-0010,After,2026-11-11,2,VPN / Citrix,5,26,60,1
+A-0011,After,2026-11-12,2,Multifactor authentication,5,26,60,1
+A-0012,After,2026-11-13,2,TowsonChart login,11,26,60,1
+A-0013,After,2026-11-14,2,Multifactor authentication,5,26,60,1
+A-0014,After,2026-11-15,2,TowsonChart login,11,26,60,1
+A-0015,After,2026-11-16,3,Password and account,11,26,60,1
+A-0016,After,2026-11-17,3,Password and account,5,26,60,1
+A-0017,After,2026-11-18,3,TowsonChart login,11,26,60,1
+A-0018,After,2026-11-19,3,VPN / Citrix,11,26,60,1
+A-0019,After,2026-11-20,3,Website access,5,26,60,1
+A-0020,After,2026-11-21,3,TowsonChart login,11,26,60,1
+A-0021,After,2026-11-22,3,Password and account,5,26,60,1
+A-0022,After,2026-11-23,4,System access,5,26,60,1
+A-0023,After,2026-11-24,4,Multifactor authentication,11,26,60,1
+A-0024,After,2026-11-25,4,TowsonChart login,11,26,60,1
+A-0025,After,2026-11-26,4,VPN / Citrix,5,26,60,1
+A-0026,After,2026-11-27,4,Password and account,5,75,60,0
+A-0027,After,2026-11-28,4,System access,5,26,60,1
+A-0028,After,2026-11-29,4,Password and account,5,26,60,1
+A-0029,After,2026-11-02,1,Password and account,5,26,60,1
+A-0030,After,2026-11-03,1,VPN / Citrix,5,26,60,1
+A-0031,After,2026-11-04,1,Password and account,11,27,60,1
+A-0032,After,2026-11-05,1,VPN / Citrix,5,26,60,1
+A-0033,After,2026-11-06,1,Multifactor authentication,11,26,60,1
+A-0034,After,2026-11-07,1,System access,11,27,60,1
+A-0035,After,2026-11-08,1,Password and account,5,26,60,1
+A-0036,After,2026-11-09,2,Prescription authorization,11,26,60,1
+A-0037,After,2026-11-10,2,VPN / Citrix,5,26,60,1
+A-0038,After,2026-11-11,2,TowsonChart login,11,26,60,1
+A-0039,After,2026-11-12,2,TowsonChart login,11,27,60,1
+A-0040,After,2026-11-13,2,VPN / Citrix,11,26,60,1
+A-0041,After,2026-11-14,2,Multifactor authentication,5,27,60,1
+A-0042,After,2026-11-15,2,Prescription authorization,11,26,60,1
+A-0043,After,2026-11-16,3,VPN / Citrix,11,26,60,1
+A-0044,After,2026-11-17,3,System access,5,26,60,1
+A-0045,After,2026-11-18,3,Password and account,11,75,60,0
+A-0046,After,2026-11-19,3,VPN / Citrix,11,26,60,1
+A-0047,After,2026-11-20,3,Password and account,5,26,60,1
+A-0048,After,2026-11-21,3,System access,5,26,60,1
+A-0049,After,2026-11-22,3,Password and account,5,26,60,1
+A-0050,After,2026-11-23,4,Website access,5,26,60,1
+A-0051,After,2026-11-24,4,Website access,11,26,60,1
+A-0052,After,2026-11-25,4,Password and account,11,26,60,1
+A-0053,After,2026-11-26,4,System access,11,26,60,1
+A-0054,After,2026-11-27,4,TowsonChart login,11,26,60,1
+A-0055,After,2026-11-28,4,Password and account,5,26,60,1
+A-0056,After,2026-11-29,4,Prescription authorization,5,26,60,1
+A-0057,After,2026-11-02,1,Password and account,11,26,60,1
+A-0058,After,2026-11-03,1,VPN / Citrix,5,26,60,1
+A-0059,After,2026-11-04,1,System access,11,26,60,1
+A-0060,After,2026-11-05,1,Website access,5,26,60,1
+A-0061,After,2026-11-06,1,Website access,5,26,60,1
+A-0062,After,2026-11-07,1,Multifactor authentication,5,26,60,1
+A-0063,After,2026-11-08,1,TowsonChart login,11,26,60,1
+A-0064,After,2026-11-09,2,TowsonChart login,5,26,60,1
+A-0065,After,2026-11-10,2,Password and account,5,26,60,1
+A-0066,After,2026-11-11,2,Multifactor authentication,5,26,60,1
+A-0067,After,2026-11-12,2,Multifactor authentication,11,26,60,1
+A-0068,After,2026-11-13,2,Website access,5,26,60,1
+A-0069,After,2026-11-14,2,Password and account,11,26,60,1
+A-0070,After,2026-11-15,2,Prescription authorization,5,26,60,1
+A-0071,After,2026-11-16,3,Password and account,11,27,60,1
+A-0072,After,2026-11-17,3,TowsonChart login,5,26,60,1
+A-0073,After,2026-11-18,3,Prescription authorization,5,26,60,1
+A-0074,After,2026-11-19,3,Website access,5,26,60,1
+A-0075,After,2026-11-20,3,Prescription authorization,5,26,60,1
+A-0076,After,2026-11-21,3,Multifactor authentication,5,26,60,1
+A-0077,After,2026-11-22,3,VPN / Citrix,11,26,60,1
+A-0078,After,2026-11-23,4,Prescription authorization,11,26,60,1
+A-0079,After,2026-11-24,4,VPN / Citrix,5,26,60,1
+A-0080,After,2026-11-25,4,VPN / Citrix,5,26,60,1
+A-0081,After,2026-11-26,4,TowsonChart login,11,26,60,1
+A-0082,After,2026-11-27,4,Password and account,11,26,60,1
+A-0083,After,2026-11-28,4,Password and account,5,26,60,1
+A-0084,After,2026-11-29,4,System access,11,26,60,1
+A-0085,After,2026-11-02,1,VPN / Citrix,11,26,60,1
+A-0086,After,2026-11-03,1,Website access,11,75,60,0
+A-0087,After,2026-11-04,1,Website access,5,26,60,1
+A-0088,After,2026-11-05,1,System access,11,26,60,1
+A-0089,After,2026-11-06,1,Website access,5,75,60,0
+A-0090,After,2026-11-07,1,Prescription authorization,11,26,60,1
+A-0091,After,2026-11-08,1,TowsonChart login,11,75,60,0
+A-0092,After,2026-11-09,2,Password and account,11,26,60,1
+A-0093,After,2026-11-10,2,Prescription authorization,5,26,60,1
+A-0094,After,2026-11-11,2,Multifactor authentication,11,26,60,1
+A-0095,After,2026-11-12,2,VPN / Citrix,5,26,60,1
+A-0096,After,2026-11-13,2,TowsonChart login,11,26,60,1
+A-0097,After,2026-11-14,2,Password and account,11,26,60,1
+A-0098,After,2026-11-15,2,VPN / Citrix,11,26,60,1
+A-0099,After,2026-11-16,3,System access,5,26,60,1
+A-0100,After,2026-11-17,3,Multifactor authentication,11,26,60,1
+A-0101,After,2026-11-18,3,Password and account,11,26,60,1
+A-0102,After,2026-11-19,3,Multifactor authentication,5,26,60,1
+A-0103,After,2026-11-20,3,VPN / Citrix,11,26,60,1
+A-0104,After,2026-11-21,3,VPN / Citrix,5,75,60,0
+A-0105,After,2026-11-22,3,TowsonChart login,11,26,60,1
+A-0106,After,2026-11-23,4,Password and account,5,26,60,1
+A-0107,After,2026-11-24,4,Prescription authorization,5,26,60,1
+A-0108,After,2026-11-25,4,Multifactor authentication,11,26,60,1
+A-0109,After,2026-11-26,4,TowsonChart login,11,75,60,0
+A-0110,After,2026-11-27,4,VPN / Citrix,11,26,60,1
+A-0111,After,2026-11-28,4,Password and account,5,26,60,1
+A-0112,After,2026-11-29,4,Website access,11,26,60,1
+A-0113,After,2026-11-02,1,VPN / Citrix,11,26,60,1
+A-0114,After,2026-11-03,1,System access,11,26,60,1
+A-0115,After,2026-11-04,1,System access,11,26,60,1
+A-0116,After,2026-11-05,1,Website access,11,26,60,1
+A-0117,After,2026-11-06,1,Prescription authorization,5,26,60,1
+A-0118,After,2026-11-07,1,Password and account,5,26,60,1
+A-0119,After,2026-11-08,1,Website access,11,26,60,1
+A-0120,After,2026-11-09,2,TowsonChart login,5,26,60,1
+A-0121,After,2026-11-10,2,Password and account,11,26,60,1
+A-0122,After,2026-11-11,2,Multifactor authentication,5,27,60,1
+A-0123,After,2026-11-12,2,Prescription authorization,11,27,60,1
+A-0124,After,2026-11-13,2,Prescription authorization,11,75,60,0
+A-0125,After,2026-11-14,2,TowsonChart login,11,27,60,1
+A-0126,After,2026-11-15,2,VPN / Citrix,5,26,60,1
+A-0127,After,2026-11-16,3,TowsonChart login,11,26,60,1
+A-0128,After,2026-11-17,3,TowsonChart login,5,26,60,1
+A-0129,After,2026-11-18,3,TowsonChart login,11,26,60,1
+A-0130,After,2026-11-19,3,TowsonChart login,11,26,60,1
+A-0131,After,2026-11-20,3,Prescription authorization,11,26,60,1
+A-0132,After,2026-11-21,3,Multifactor authentication,5,26,60,1
+A-0133,After,2026-11-22,3,Prescription authorization,11,26,60,1
+A-0134,After,2026-11-23,4,TowsonChart login,5,26,60,1
+A-0135,After,2026-11-24,4,Multifactor authentication,11,26,60,1
+A-0136,After,2026-11-25,4,Website access,11,26,60,1
+A-0137,After,2026-11-26,4,System access,5,26,60,1
+A-0138,After,2026-11-27,4,Website access,11,75,60,0
+A-0139,After,2026-11-28,4,Multifactor authentication,11,26,60,1
+A-0140,After,2026-11-29,4,Password and account,11,26,60,1
+A-0141,After,2026-11-02,1,Password and account,5,26,60,1
+A-0142,After,2026-11-03,1,Website access,11,26,60,1
+A-0143,After,2026-11-04,1,Password and account,11,26,60,1
+A-0144,After,2026-11-05,1,System access,5,26,60,1
+A-0145,After,2026-11-06,1,TowsonChart login,11,26,60,1
+A-0146,After,2026-11-07,1,TowsonChart login,5,26,60,1
+A-0147,After,2026-11-08,1,Password and account,11,27,60,1
+A-0148,After,2026-11-09,2,Password and account,11,26,60,1
+A-0149,After,2026-11-10,2,Password and account,11,26,60,1
+A-0150,After,2026-11-11,2,Multifactor authentication,5,26,60,1
+A-0151,After,2026-11-12,2,Password and account,11,26,60,1
+A-0152,After,2026-11-13,2,Password and account,5,26,60,1
+A-0153,After,2026-11-14,2,Website access,11,26,60,1
+A-0154,After,2026-11-15,2,TowsonChart login,5,26,60,1
+A-0155,After,2026-11-16,3,Password and account,11,26,60,1
+A-0156,After,2026-11-17,3,Multifactor authentication,5,26,60,1
+A-0157,After,2026-11-18,3,Multifactor authentication,11,26,60,1
+A-0158,After,2026-11-19,3,TowsonChart login,11,27,60,1
+A-0159,After,2026-11-20,3,Website access,11,26,60,1
+A-0160,After,2026-11-21,3,VPN / Citrix,11,27,60,1
+A-0161,After,2026-11-22,3,VPN / Citrix,5,26,60,1
+A-0162,After,2026-11-23,4,Website access,11,26,60,1
+A-0163,After,2026-11-24,4,Multifactor authentication,11,26,60,1
+A-0164,After,2026-11-25,4,TowsonChart login,5,26,60,1
+A-0165,After,2026-11-26,4,Multifactor authentication,11,26,60,1
+A-0166,After,2026-11-27,4,Multifactor authentication,11,26,60,1
+A-0167,After,2026-11-28,4,VPN / Citrix,5,26,60,1
+A-0168,After,2026-11-29,4,Password and account,5,26,60,1
+A-0169,After,2026-11-02,1,Password and account,5,26,60,1
+A-0170,After,2026-11-03,1,Multifactor authentication,5,26,60,1
+A-0171,After,2026-11-04,1,TowsonChart login,5,26,60,1
+A-0172,After,2026-11-05,1,Prescription authorization,5,26,60,1
+A-0173,After,2026-11-06,1,Prescription authorization,11,26,60,1
+A-0174,After,2026-11-07,1,Prescription authorization,11,26,60,1
+A-0175,After,2026-11-08,1,Multifactor authentication,11,26,60,1
+A-0176,After,2026-11-09,2,TowsonChart login,5,26,60,1
+A-0177,After,2026-11-10,2,Website access,5,26,60,1
+A-0178,After,2026-11-11,2,VPN / Citrix,11,26,60,1
+A-0179,After,2026-11-12,2,Password and account,5,26,60,1
+A-0180,After,2026-11-13,2,Multifactor authentication,5,26,60,1
+A-0181,After,2026-11-14,2,Password and account,11,26,60,1
+A-0182,After,2026-11-15,2,Password and account,11,26,60,1
+A-0183,After,2026-11-16,3,Multifactor authentication,11,75,60,0
+A-0184,After,2026-11-17,3,System access,11,26,60,1
+A-0185,After,2026-11-18,3,VPN / Citrix,11,26,60,1
+A-0186,After,2026-11-19,3,System access,11,26,60,1
+A-0187,After,2026-11-20,3,TowsonChart login,11,26,60,1
+A-0188,After,2026-11-21,3,Multifactor authentication,11,26,60,1
+A-0189,After,2026-11-22,3,TowsonChart login,5,26,60,1
+A-0190,After,2026-11-23,4,VPN / Citrix,11,26,60,1
+A-0191,After,2026-11-24,4,TowsonChart login,5,26,60,1
+A-0192,After,2026-11-25,4,Multifactor authentication,11,27,60,1
+A-0193,After,2026-11-26,4,Multifactor authentication,5,26,60,1
+A-0194,After,2026-11-27,4,TowsonChart login,5,26,60,1
+A-0195,After,2026-11-28,4,TowsonChart login,5,27,60,1
+A-0196,After,2026-11-29,4,Multifactor authentication,11,26,60,1
+A-0197,After,2026-11-02,1,TowsonChart login,11,26,60,1
+A-0198,After,2026-11-03,1,Website access,5,26,60,1
+A-0199,After,2026-11-04,1,TowsonChart login,5,26,60,1
+A-0200,After,2026-11-05,1,System access,11,26,60,1
+A-0201,After,2026-11-06,1,Multifactor authentication,5,26,60,1
+A-0202,After,2026-11-07,1,Password and account,11,26,60,1
+A-0203,After,2026-11-08,1,Password and account,11,26,60,1
+A-0204,After,2026-11-09,2,TowsonChart login,11,26,60,1
+A-0205,After,2026-11-10,2,Website access,11,27,60,1
+A-0206,After,2026-11-11,2,Password and account,11,26,60,1
+A-0207,After,2026-11-12,2,VPN / Citrix,5,26,60,1
+A-0208,After,2026-11-13,2,TowsonChart login,5,26,60,1
+A-0209,After,2026-11-14,2,Prescription authorization,5,26,60,1
+A-0210,After,2026-11-15,2,Prescription authorization,5,26,60,1
+A-0211,After,2026-11-16,3,Password and account,5,26,60,1
+A-0212,After,2026-11-17,3,VPN / Citrix,11,26,60,1
+A-0213,After,2026-11-18,3,TowsonChart login,5,26,60,1
+A-0214,After,2026-11-19,3,Password and account,5,75,60,0
+A-0215,After,2026-11-20,3,VPN / Citrix,11,26,60,1
+A-0216,After,2026-11-21,3,VPN / Citrix,5,26,60,1
+A-0217,After,2026-11-22,3,Password and account,11,75,60,0
+A-0218,After,2026-11-23,4,VPN / Citrix,11,26,60,1
+A-0219,After,2026-11-24,4,Multifactor authentication,5,26,60,1
+A-0220,After,2026-11-25,4,System access,5,26,60,1
+A-0221,After,2026-11-26,4,Multifactor authentication,5,26,60,1
+A-0222,After,2026-11-27,4,TowsonChart login,11,26,60,1
+A-0223,After,2026-11-28,4,Password and account,5,75,60,0
+A-0224,After,2026-11-29,4,Multifactor authentication,5,26,60,1
+A-0225,After,2026-11-02,1,TowsonChart login,11,26,60,1
+A-0226,After,2026-11-03,1,Password and account,5,26,60,1
+A-0227,After,2026-11-04,1,Password and account,11,26,60,1
+A-0228,After,2026-11-05,1,Password and account,11,26,60,1
+A-0229,After,2026-11-06,1,Password and account,11,26,60,1
+A-0230,After,2026-11-07,1,Prescription authorization,5,26,60,1
+A-0231,After,2026-11-08,1,Password and account,5,27,60,1
+A-0232,After,2026-11-09,2,TowsonChart login,5,26,60,1
+A-0233,After,2026-11-10,2,TowsonChart login,5,75,60,0
+A-0234,After,2026-11-11,2,System access,5,26,60,1
+A-0235,After,2026-11-12,2,Prescription authorization,5,26,60,1
+A-0236,After,2026-11-13,2,Password and account,11,26,60,1
+A-0237,After,2026-11-14,2,Multifactor authentication,11,26,60,1
+A-0238,After,2026-11-15,2,Prescription authorization,5,26,60,1
+A-0239,After,2026-11-16,3,Password and account,5,26,60,1
+A-0240,After,2026-11-17,3,Password and account,5,26,60,1
+A-0241,After,2026-11-18,3,Prescription authorization,5,75,60,0
+A-0242,After,2026-11-19,3,TowsonChart login,5,26,60,1
+A-0243,After,2026-11-20,3,Password and account,5,75,60,0
+A-0244,After,2026-11-21,3,Password and account,5,75,60,0
+A-0245,After,2026-11-22,3,Password and account,5,26,60,1
+A-0246,After,2026-11-23,4,TowsonChart login,11,26,60,1
+A-0247,After,2026-11-24,4,VPN / Citrix,11,26,60,1
+A-0248,After,2026-11-25,4,Password and account,5,26,60,1
+A-0249,After,2026-11-26,4,Password and account,5,26,60,1
+A-0250,After,2026-11-27,4,Password and account,5,26,60,1
+A-0251,After,2026-11-28,4,Password and account,5,26,60,1
+A-0252,After,2026-11-29,4,Password and account,11,26,60,1
+A-0253,After,2026-11-02,1,Multifactor authentication,11,26,60,1
+A-0254,After,2026-11-03,1,TowsonChart login,5,26,60,1
+A-0255,After,2026-11-04,1,VPN / Citrix,5,26,60,1
+A-0256,After,2026-11-05,1,VPN / Citrix,5,26,60,1
+A-0257,After,2026-11-06,1,Prescription authorization,11,26,60,1
+A-0258,After,2026-11-07,1,VPN / Citrix,11,26,60,1
+A-0259,After,2026-11-08,1,TowsonChart login,5,26,60,1
+A-0260,After,2026-11-09,2,Website access,5,26,60,1
+A-0261,After,2026-11-10,2,Prescription authorization,11,26,60,1
+A-0262,After,2026-11-11,2,Password and account,11,26,60,1
+A-0263,After,2026-11-12,2,Website access,11,26,60,1
+A-0264,After,2026-11-13,2,Prescription authorization,11,26,60,1
+A-0265,After,2026-11-14,2,Password and account,11,26,60,1
+A-0266,After,2026-11-15,2,Website access,5,26,60,1
+A-0267,After,2026-11-16,3,Password and account,5,26,60,1
+A-0268,After,2026-11-17,3,Website access,11,26,60,1
+A-0269,After,2026-11-18,3,TowsonChart login,11,75,60,0
+A-0270,After,2026-11-19,3,Website access,5,26,60,1
+A-0271,After,2026-11-20,3,VPN / Citrix,11,27,60,1
+A-0272,After,2026-11-21,3,Website access,11,26,60,1
+A-0273,After,2026-11-22,3,Multifactor authentication,11,75,60,0
+A-0274,After,2026-11-23,4,VPN / Citrix,5,26,60,1
+A-0275,After,2026-11-24,4,System access,5,26,60,1
+A-0276,After,2026-11-25,4,System access,5,26,60,1
+A-0277,After,2026-11-26,4,Website access,11,26,60,1
+A-0278,After,2026-11-27,4,Multifactor authentication,5,26,60,1
+A-0279,After,2026-11-28,4,System access,11,26,60,1
+A-0280,After,2026-11-29,4,Website access,5,26,60,1
+A-0281,After,2026-11-02,1,Password and account,5,75,60,0
+A-0282,After,2026-11-03,1,VPN / Citrix,5,26,60,1
+A-0283,After,2026-11-04,1,System access,11,26,60,1
+A-0284,After,2026-11-05,1,System access,5,26,60,1
+A-0285,After,2026-11-06,1,System access,5,26,60,1
+A-0286,After,2026-11-07,1,VPN / Citrix,5,26,60,1
+A-0287,After,2026-11-08,1,System access,5,26,60,1
+A-0288,After,2026-11-09,2,Multifactor authentication,5,27,60,1
+A-0289,After,2026-11-10,2,Prescription authorization,11,75,60,0
+A-0290,After,2026-11-11,2,Password and account,11,26,60,1
+A-0291,After,2026-11-12,2,Prescription authorization,5,26,60,1
+A-0292,After,2026-11-13,2,Multifactor authentication,11,26,60,1
+A-0293,After,2026-11-14,2,Password and account,5,26,60,1
+A-0294,After,2026-11-15,2,Multifactor authentication,11,26,60,1
+A-0295,After,2026-11-16,3,Prescription authorization,11,26,60,1
+A-0296,After,2026-11-17,3,Password and account,11,26,60,1
+A-0297,After,2026-11-18,3,Prescription authorization,11,26,60,1
+A-0298,After,2026-11-19,3,TowsonChart login,11,27,60,1
+A-0299,After,2026-11-20,3,Multifactor authentication,5,26,60,1
+A-0300,After,2026-11-21,3,Website access,5,26,60,1
+A-0301,After,2026-11-22,3,Multifactor authentication,5,26,60,1
+A-0302,After,2026-11-23,4,System access,11,26,60,1
+A-0303,After,2026-11-24,4,TowsonChart login,5,26,60,1
+A-0304,After,2026-11-25,4,Prescription authorization,11,26,60,1
+A-0305,After,2026-11-26,4,TowsonChart login,5,26,60,1
+A-0306,After,2026-11-27,4,TowsonChart login,11,26,60,1
+A-0307,After,2026-11-28,4,Password and account,11,26,60,1
+A-0308,After,2026-11-29,4,Multifactor authentication,5,26,60,1
+A-0309,After,2026-11-02,1,TowsonChart login,11,26,60,1
+A-0310,After,2026-11-03,1,Website access,5,26,60,1
+A-0311,After,2026-11-04,1,VPN / Citrix,5,26,60,1
+A-0312,After,2026-11-05,1,TowsonChart login,5,26,60,1
+A-0313,After,2026-11-06,1,Website access,11,26,60,1
+A-0314,After,2026-11-07,1,System access,5,75,60,0
+A-0315,After,2026-11-08,1,Password and account,11,26,60,1
+A-0316,After,2026-11-09,2,TowsonChart login,11,26,60,1
+A-0317,After,2026-11-10,2,Website access,5,26,60,1
+A-0318,After,2026-11-11,2,Website access,11,26,60,1
+A-0319,After,2026-11-12,2,System access,5,26,60,1
+A-0320,After,2026-11-13,2,System access,5,26,60,1
+A-0321,After,2026-11-14,2,Password and account,5,26,60,1
+A-0322,After,2026-11-15,2,TowsonChart login,11,26,60,1
+A-0323,After,2026-11-16,3,TowsonChart login,11,26,60,1
+A-0324,After,2026-11-17,3,VPN / Citrix,5,26,60,1
+A-0325,After,2026-11-18,3,TowsonChart login,11,26,60,1
+A-0326,After,2026-11-19,3,Password and account,5,26,60,1
+A-0327,After,2026-11-20,3,Multifactor authentication,5,27,60,1
+A-0328,After,2026-11-21,3,Password and account,5,26,60,1
+A-0329,After,2026-11-22,3,TowsonChart login,11,26,60,1
+A-0330,After,2026-11-23,4,TowsonChart login,11,75,60,0
+A-0331,After,2026-11-24,4,Multifactor authentication,11,26,60,1
+A-0332,After,2026-11-25,4,System access,11,26,60,1
+A-0333,After,2026-11-26,4,Password and account,5,75,60,0
+A-0334,After,2026-11-27,4,Website access,11,26,60,1
+A-0335,After,2026-11-28,4,TowsonChart login,5,26,60,1
+A-0336,After,2026-11-29,4,Password and account,11,26,60,1
+A-0337,After,2026-11-02,1,VPN / Citrix,5,26,60,1
+A-0338,After,2026-11-03,1,TowsonChart login,5,26,60,1
+A-0339,After,2026-11-04,1,TowsonChart login,11,75,60,0
+A-0340,After,2026-11-05,1,Multifactor authentication,5,26,60,1
+A-0341,After,2026-11-06,1,Password and account,5,26,60,1
+A-0342,After,2026-11-07,1,System access,11,26,60,1
+A-0343,After,2026-11-08,1,System access,11,26,60,1
+A-0344,After,2026-11-09,2,TowsonChart login,11,26,60,1
+A-0345,After,2026-11-10,2,VPN / Citrix,5,27,60,1
+A-0346,After,2026-11-11,2,Website access,11,26,60,1
+A-0347,After,2026-11-12,2,System access,11,26,60,1
+A-0348,After,2026-11-13,2,System access,5,26,60,1
+A-0349,After,2026-11-14,2,VPN / Citrix,11,26,60,1
+A-0350,After,2026-11-15,2,System access,11,26,60,1
+A-0351,After,2026-11-16,3,Password and account,5,26,60,1
+A-0352,After,2026-11-17,3,VPN / Citrix,5,26,60,1
+A-0353,After,2026-11-18,3,VPN / Citrix,5,26,60,1
+A-0354,After,2026-11-19,3,System access,5,26,60,1
+A-0355,After,2026-11-20,3,Prescription authorization,5,26,60,1
+A-0356,After,2026-11-21,3,VPN / Citrix,5,26,60,1
+A-0357,After,2026-11-22,3,Website access,11,27,60,1
+A-0358,After,2026-11-23,4,Multifactor authentication,11,26,60,1
+A-0359,After,2026-11-24,4,Website access,11,26,60,1
+A-0360,After,2026-11-25,4,Prescription authorization,11,26,60,1
+A-0361,After,2026-11-26,4,TowsonChart login,11,26,60,1
+A-0362,After,2026-11-27,4,System access,5,26,60,1
+A-0363,After,2026-11-28,4,Multifactor authentication,11,75,60,0
+A-0364,After,2026-11-29,4,TowsonChart login,11,26,60,1
+A-0365,After,2026-11-02,1,Website access,11,26,60,1
+A-0366,After,2026-11-03,1,Website access,11,26,60,1
+A-0367,After,2026-11-04,1,Website access,11,26,60,1
+A-0368,After,2026-11-05,1,TowsonChart login,5,26,60,1
+A-0369,After,2026-11-06,1,TowsonChart login,5,75,60,0
+A-0370,After,2026-11-07,1,Password and account,11,27,60,1
+A-0371,After,2026-11-08,1,Password and account,11,27,60,1
+A-0372,After,2026-11-09,2,VPN / Citrix,11,26,60,1
+A-0373,After,2026-11-10,2,Website access,5,26,60,1
+A-0374,After,2026-11-11,2,TowsonChart login,5,26,60,1
+A-0375,After,2026-11-12,2,Password and account,5,26,60,1
+A-0376,After,2026-11-13,2,TowsonChart login,11,75,60,0
+A-0377,After,2026-11-14,2,System access,5,26,60,1
+A-0378,After,2026-11-15,2,TowsonChart login,11,26,60,1
+A-0379,After,2026-11-16,3,Prescription authorization,11,27,60,1
+A-0380,After,2026-11-17,3,TowsonChart login,5,26,60,1
+A-0381,After,2026-11-18,3,Multifactor authentication,5,26,60,1
+A-0382,After,2026-11-19,3,Multifactor authentication,11,75,60,0
+A-0383,After,2026-11-20,3,Multifactor authentication,11,26,60,1
+A-0384,After,2026-11-21,3,Website access,11,26,60,1
+A-0385,After,2026-11-22,3,System access,5,26,60,1
+A-0386,After,2026-11-23,4,System access,11,26,60,1
+A-0387,After,2026-11-24,4,TowsonChart login,11,26,60,1
+A-0388,After,2026-11-25,4,Multifactor authentication,11,26,60,1
+A-0389,After,2026-11-26,4,System access,5,26,60,1
+A-0390,After,2026-11-27,4,Multifactor authentication,5,26,60,1
+A-0391,After,2026-11-28,4,TowsonChart login,11,26,60,1
+A-0392,After,2026-11-29,4,TowsonChart login,5,26,60,1
+A-0393,After,2026-11-02,1,TowsonChart login,11,26,60,1
+A-0394,After,2026-11-03,1,Website access,11,26,60,1
+A-0395,After,2026-11-04,1,TowsonChart login,5,26,60,1
+A-0396,After,2026-11-05,1,Password and account,11,26,60,1
+A-0397,After,2026-11-06,1,Password and account,5,26,60,1
+A-0398,After,2026-11-07,1,Password and account,11,26,60,1
+A-0399,After,2026-11-08,1,System access,5,26,60,1
+A-0400,After,2026-11-09,2,Website access,5,26,60,1
+A-0401,After,2026-11-10,2,System access,5,26,60,1
+A-0402,After,2026-11-11,2,TowsonChart login,5,27,60,1
+A-0403,After,2026-11-12,2,Multifactor authentication,5,26,60,1
+A-0404,After,2026-11-13,2,TowsonChart login,5,26,60,1
+A-0405,After,2026-11-14,2,VPN / Citrix,5,26,60,1
+A-0406,After,2026-11-15,2,Multifactor authentication,11,26,60,1
+A-0407,After,2026-11-16,3,Multifactor authentication,5,26,60,1
+A-0408,After,2026-11-17,3,VPN / Citrix,5,26,60,1
+A-0409,After,2026-11-18,3,Password and account,11,26,60,1
+A-0410,After,2026-11-19,3,Multifactor authentication,5,26,60,1
+A-0411,After,2026-11-20,3,Multifactor authentication,11,26,60,1
+A-0412,After,2026-11-21,3,Password and account,11,26,60,1
+A-0413,After,2026-11-22,3,TowsonChart login,11,26,60,1
+A-0414,After,2026-11-23,4,Prescription authorization,5,26,60,1
+A-0415,After,2026-11-24,4,Multifactor authentication,11,26,60,1
+A-0416,After,2026-11-25,4,Password and account,5,26,60,1
+A-0417,After,2026-11-26,4,System access,11,26,60,1
+A-0418,After,2026-11-27,4,Password and account,11,26,60,1
+A-0419,After,2026-11-28,4,Website access,5,26,60,1
+A-0420,After,2026-11-29,4,Multifactor authentication,5,26,60,1
+A-0421,After,2026-11-02,1,System access,5,26,60,1
+A-0422,After,2026-11-03,1,Prescription authorization,11,26,60,1
+A-0423,After,2026-11-04,1,Website access,5,26,60,1
+A-0424,After,2026-11-05,1,Multifactor authentication,11,26,60,1
+A-0425,After,2026-11-06,1,TowsonChart login,11,27,60,1
+A-0426,After,2026-11-07,1,VPN / Citrix,5,26,60,1
+A-0427,After,2026-11-08,1,Password and account,5,26,60,1
+A-0428,After,2026-11-09,2,TowsonChart login,5,26,60,1
+A-0429,After,2026-11-10,2,TowsonChart login,11,26,60,1
+A-0430,After,2026-11-11,2,VPN / Citrix,11,26,60,1
+A-0431,After,2026-11-12,2,TowsonChart login,5,26,60,1
+A-0432,After,2026-11-13,2,Website access,11,26,60,1
+A-0433,After,2026-11-14,2,TowsonChart login,5,26,60,1
+A-0434,After,2026-11-15,2,Prescription authorization,5,26,60,1
+A-0435,After,2026-11-16,3,System access,11,26,60,1
+A-0436,After,2026-11-17,3,System access,5,26,60,1
+A-0437,After,2026-11-18,3,TowsonChart login,11,26,60,1
+A-0438,After,2026-11-19,3,Password and account,11,26,60,1
+A-0439,After,2026-11-20,3,TowsonChart login,5,26,60,1
+A-0440,After,2026-11-21,3,Multifactor authentication,5,26,60,1
+A-0441,After,2026-11-22,3,Website access,11,75,60,0
+A-0442,After,2026-11-23,4,Multifactor authentication,11,26,60,1
+A-0443,After,2026-11-24,4,System access,5,26,60,1
+A-0444,After,2026-11-25,4,Website access,5,26,60,1
+A-0445,After,2026-11-26,4,Password and account,11,26,60,1
+A-0446,After,2026-11-27,4,Password and account,11,26,60,1
+A-0447,After,2026-11-28,4,TowsonChart login,5,26,60,1
+A-0448,After,2026-11-29,4,Website access,11,26,60,1
+A-0449,After,2026-11-02,1,Password and account,11,26,60,1
+A-0450,After,2026-11-03,1,TowsonChart login,5,26,60,1
+A-0451,After,2026-11-04,1,Multifactor authentication,11,26,60,1
+A-0452,After,2026-11-05,1,TowsonChart login,11,26,60,1
+A-0453,After,2026-11-06,1,VPN / Citrix,5,75,60,0
+A-0454,After,2026-11-07,1,Website access,5,26,60,1
+A-0455,After,2026-11-08,1,VPN / Citrix,11,75,60,0
+A-0456,After,2026-11-09,2,VPN / Citrix,11,26,60,1
+A-0457,After,2026-11-10,2,Password and account,11,26,60,1
+A-0458,After,2026-11-11,2,Website access,5,26,60,1
+A-0459,After,2026-11-12,2,VPN / Citrix,11,26,60,1
+A-0460,After,2026-11-13,2,VPN / Citrix,5,75,60,0
+A-0461,After,2026-11-14,2,Multifactor authentication,5,26,60,1
+A-0462,After,2026-11-15,2,TowsonChart login,5,26,60,1
+A-0463,After,2026-11-16,3,Password and account,5,26,60,1
+A-0464,After,2026-11-17,3,Website access,5,26,60,1
+A-0465,After,2026-11-18,3,Prescription authorization,11,26,60,1
+A-0466,After,2026-11-19,3,Multifactor authentication,11,26,60,1
+A-0467,After,2026-11-20,3,Password and account,5,27,60,1
+A-0468,After,2026-11-21,3,Prescription authorization,11,27,60,1
+A-0469,After,2026-11-22,3,Website access,11,27,60,1
+A-0470,After,2026-11-23,4,Multifactor authentication,5,26,60,1
+A-0471,After,2026-11-24,4,Password and account,5,26,60,1
+A-0472,After,2026-11-25,4,Prescription authorization,5,75,60,0
+A-0473,After,2026-11-26,4,Multifactor authentication,5,26,60,1
+A-0474,After,2026-11-27,4,VPN / Citrix,5,27,60,1
+A-0475,After,2026-11-28,4,TowsonChart login,5,27,60,1
+A-0476,After,2026-11-29,4,Password and account,5,26,60,1
+A-0477,After,2026-11-02,1,TowsonChart login,5,26,60,1
+A-0478,After,2026-11-03,1,TowsonChart login,11,75,60,0
+A-0479,After,2026-11-04,1,Multifactor authentication,11,26,60,1
+A-0480,After,2026-11-05,1,VPN / Citrix,11,75,60,0
+A-0481,After,2026-11-06,1,Website access,5,26,60,1
+A-0482,After,2026-11-07,1,TowsonChart login,5,26,60,1
+A-0483,After,2026-11-08,1,Website access,5,26,60,1
+A-0484,After,2026-11-09,2,Password and account,11,26,60,1
+A-0485,After,2026-11-10,2,Multifactor authentication,11,26,60,1
+A-0486,After,2026-11-11,2,TowsonChart login,5,26,60,1
+A-0487,After,2026-11-12,2,Prescription authorization,11,26,60,1
+A-0488,After,2026-11-13,2,System access,5,75,60,0
+A-0489,After,2026-11-14,2,VPN / Citrix,11,27,60,1
+A-0490,After,2026-11-15,2,Multifactor authentication,5,26,60,1
+A-0491,After,2026-11-16,3,System access,11,26,60,1
+A-0492,After,2026-11-17,3,TowsonChart login,11,26,60,1
+A-0493,After,2026-11-18,3,TowsonChart login,11,26,60,1
+A-0494,After,2026-11-19,3,Password and account,11,75,60,0
+A-0495,After,2026-11-20,3,TowsonChart login,11,26,60,1
+A-0496,After,2026-11-21,3,TowsonChart login,11,26,60,1
+A-0497,After,2026-11-22,3,Password and account,5,26,60,1
+A-0498,After,2026-11-23,4,Multifactor authentication,5,26,60,1
+A-0499,After,2026-11-24,4,VPN / Citrix,11,26,60,1
+A-0500,After,2026-11-25,4,System access,5,26,60,1
+A-0501,After,2026-11-26,4,TowsonChart login,5,75,60,0
+A-0502,After,2026-11-27,4,TowsonChart login,5,27,60,1
+A-0503,After,2026-11-28,4,Prescription authorization,5,26,60,1
+A-0504,After,2026-11-29,4,Multifactor authentication,5,26,60,1
+A-0505,After,2026-11-02,1,VPN / Citrix,5,26,60,1
+A-0506,After,2026-11-03,1,Multifactor authentication,5,27,60,1
+A-0507,After,2026-11-04,1,Prescription authorization,11,75,60,0
+A-0508,After,2026-11-05,1,Prescription authorization,5,26,60,1
+A-0509,After,2026-11-06,1,System access,5,26,60,1
+A-0510,After,2026-11-07,1,TowsonChart login,11,26,60,1
+A-0511,After,2026-11-08,1,System access,5,26,60,1
+A-0512,After,2026-11-09,2,VPN / Citrix,5,26,60,1
+A-0513,After,2026-11-10,2,Prescription authorization,5,26,60,1
+A-0514,After,2026-11-11,2,System access,11,27,60,1
+A-0515,After,2026-11-12,2,Multifactor authentication,5,26,60,1
+A-0516,After,2026-11-13,2,Multifactor authentication,11,26,60,1
+A-0517,After,2026-11-14,2,Prescription authorization,5,26,60,1
+A-0518,After,2026-11-15,2,Multifactor authentication,5,26,60,1
+A-0519,After,2026-11-16,3,Password and account,5,26,60,1
+A-0520,After,2026-11-17,3,System access,5,26,60,1
+A-0521,After,2026-11-18,3,VPN / Citrix,5,26,60,1
+A-0522,After,2026-11-19,3,Prescription authorization,11,26,60,1
+A-0523,After,2026-11-20,3,System access,11,26,60,1
+A-0524,After,2026-11-21,3,System access,11,26,60,1
+A-0525,After,2026-11-22,3,TowsonChart login,5,26,60,1
+A-0526,After,2026-11-23,4,System access,5,26,60,1
+A-0527,After,2026-11-24,4,Website access,5,26,60,1
+A-0528,After,2026-11-25,4,VPN / Citrix,5,27,60,1
+A-0529,After,2026-11-26,4,Website access,5,26,60,1
+A-0530,After,2026-11-27,4,VPN / Citrix,11,27,60,1
+A-0531,After,2026-11-28,4,TowsonChart login,11,26,60,1
+A-0532,After,2026-11-29,4,VPN / Citrix,11,26,60,1
+A-0533,After,2026-11-02,1,TowsonChart login,5,26,60,1
+A-0534,After,2026-11-03,1,Password and account,11,26,60,1
+A-0535,After,2026-11-04,1,Prescription authorization,5,26,60,1
+A-0536,After,2026-11-05,1,System access,5,26,60,1
+A-0537,After,2026-11-06,1,Prescription authorization,5,26,60,1
+A-0538,After,2026-11-07,1,Multifactor authentication,11,26,60,1
+A-0539,After,2026-11-08,1,TowsonChart login,11,26,60,1
+A-0540,After,2026-11-09,2,Password and account,11,26,60,1
+A-0541,After,2026-11-10,2,Prescription authorization,5,26,60,1
+A-0542,After,2026-11-11,2,System access,11,26,60,1
+A-0543,After,2026-11-12,2,Prescription authorization,5,26,60,1
+A-0544,After,2026-11-13,2,System access,11,26,60,1
+A-0545,After,2026-11-14,2,TowsonChart login,11,26,60,1
+A-0546,After,2026-11-15,2,Password and account,11,27,60,1
+A-0547,After,2026-11-16,3,Multifactor authentication,5,27,60,1
+A-0548,After,2026-11-17,3,VPN / Citrix,11,26,60,1
+A-0549,After,2026-11-18,3,TowsonChart login,5,26,60,1
+A-0550,After,2026-11-19,3,Prescription authorization,11,26,60,1
+A-0551,After,2026-11-20,3,Multifactor authentication,11,27,60,1
+A-0552,After,2026-11-21,3,Multifactor authentication,11,27,60,1
+A-0553,After,2026-11-22,3,Website access,5,26,60,1
+A-0554,After,2026-11-23,4,Website access,5,26,60,1
+A-0555,After,2026-11-24,4,Password and account,5,26,60,1
+A-0556,After,2026-11-25,4,Password and account,5,26,60,1
+A-0557,After,2026-11-26,4,Password and account,5,26,60,1
+A-0558,After,2026-11-27,4,VPN / Citrix,11,75,60,0
+A-0559,After,2026-11-28,4,System access,5,27,60,1
+A-0560,After,2026-11-29,4,VPN / Citrix,5,26,60,1
+A-0561,After,2026-11-02,1,VPN / Citrix,5,26,60,1
+A-0562,After,2026-11-03,1,TowsonChart login,5,26,60,1
+A-0563,After,2026-11-04,1,Password and account,11,26,60,1
+A-0564,After,2026-11-05,1,Password and account,5,26,60,1
+A-0565,After,2026-11-06,1,Password and account,5,26,60,1
+A-0566,After,2026-11-07,1,TowsonChart login,5,26,60,1
+A-0567,After,2026-11-08,1,Multifactor authentication,11,26,60,1
+A-0568,After,2026-11-09,2,VPN / Citrix,5,27,60,1
+A-0569,After,2026-11-10,2,Multifactor authentication,5,26,60,1
+A-0570,After,2026-11-11,2,Password and account,5,26,60,1
+A-0571,After,2026-11-12,2,Password and account,5,75,60,0
+A-0572,After,2026-11-13,2,Prescription authorization,5,26,60,1
+A-0573,After,2026-11-14,2,Multifactor authentication,5,75,60,0
+A-0574,After,2026-11-15,2,Multifactor authentication,5,26,60,1
+A-0575,After,2026-11-16,3,Website access,5,26,60,1
+A-0576,After,2026-11-17,3,Website access,5,26,60,1
+A-0577,After,2026-11-18,3,System access,5,75,60,0
+A-0578,After,2026-11-19,3,TowsonChart login,11,26,60,1
+A-0579,After,2026-11-20,3,TowsonChart login,5,75,60,0
+A-0580,After,2026-11-21,3,Website access,5,26,60,1
+A-0581,After,2026-11-22,3,Password and account,11,26,60,1
+A-0582,After,2026-11-23,4,TowsonChart login,5,26,60,1
+A-0583,After,2026-11-24,4,Prescription authorization,5,26,60,1
+A-0584,After,2026-11-25,4,Password and account,5,26,60,1
+A-0585,After,2026-11-26,4,Multifactor authentication,5,26,60,1
+A-0586,After,2026-11-27,4,TowsonChart login,11,26,60,1
+A-0587,After,2026-11-28,4,VPN / Citrix,5,26,60,1
+A-0588,After,2026-11-29,4,Multifactor authentication,5,26,60,1
+A-0589,After,2026-11-02,1,Prescription authorization,11,26,60,1
+A-0590,After,2026-11-03,1,Multifactor authentication,11,26,60,1
+A-0591,After,2026-11-04,1,TowsonChart login,11,26,60,1
+A-0592,After,2026-11-05,1,Prescription authorization,5,26,60,1
+A-0593,After,2026-11-06,1,VPN / Citrix,5,75,60,0
+A-0594,After,2026-11-07,1,TowsonChart login,5,26,60,1
+A-0595,After,2026-11-08,1,Password and account,5,26,60,1
+A-0596,After,2026-11-09,2,Multifactor authentication,11,26,60,1
+A-0597,After,2026-11-10,2,Website access,11,26,60,1
+A-0598,After,2026-11-11,2,Multifactor authentication,5,26,60,1
+A-0599,After,2026-11-12,2,Password and account,5,26,60,1
+A-0600,After,2026-11-13,2,TowsonChart login,11,26,60,1
+A-0601,After,2026-11-14,2,VPN / Citrix,5,27,60,1
+A-0602,After,2026-11-15,2,Password and account,11,26,60,1
+A-0603,After,2026-11-16,3,Password and account,5,26,60,1
+A-0604,After,2026-11-17,3,Multifactor authentication,5,26,60,1
+A-0605,After,2026-11-18,3,System access,11,26,60,1
+A-0606,After,2026-11-19,3,Website access,11,26,60,1
+A-0607,After,2026-11-20,3,Prescription authorization,5,75,60,0
+A-0608,After,2026-11-21,3,Multifactor authentication,5,26,60,1
+A-0609,After,2026-11-22,3,Website access,11,26,60,1
+A-0610,After,2026-11-23,4,System access,5,26,60,1
+A-0611,After,2026-11-24,4,Multifactor authentication,5,26,60,1
+A-0612,After,2026-11-25,4,Prescription authorization,5,27,60,1
+A-0613,After,2026-11-26,4,Website access,11,26,60,1
+A-0614,After,2026-11-27,4,Website access,11,26,60,1
+A-0615,After,2026-11-28,4,TowsonChart login,11,26,60,1
+A-0616,After,2026-11-29,4,Multifactor authentication,11,26,60,1
+A-0617,After,2026-11-02,1,Password and account,11,26,60,1
+A-0618,After,2026-11-03,1,Multifactor authentication,5,26,60,1
+A-0619,After,2026-11-04,1,Password and account,11,26,60,1
+A-0620,After,2026-11-05,1,Website access,11,26,60,1
+A-0621,After,2026-11-06,1,TowsonChart login,5,75,60,0
+A-0622,After,2026-11-07,1,Prescription authorization,11,26,60,1
+A-0623,After,2026-11-08,1,Multifactor authentication,5,26,60,1
+A-0624,After,2026-11-09,2,Prescription authorization,11,26,60,1
+A-0625,After,2026-11-10,2,Password and account,11,26,60,1
+A-0626,After,2026-11-11,2,System access,5,26,60,1
+A-0627,After,2026-11-12,2,System access,11,75,60,0
+A-0628,After,2026-11-13,2,TowsonChart login,11,26,60,1
+A-0629,After,2026-11-14,2,Prescription authorization,11,26,60,1
+A-0630,After,2026-11-15,2,Password and account,11,75,60,0
+A-0631,After,2026-11-16,3,TowsonChart login,11,75,60,0
+A-0632,After,2026-11-17,3,VPN / Citrix,11,26,60,1
+A-0633,After,2026-11-18,3,System access,11,26,60,1
+A-0634,After,2026-11-19,3,TowsonChart login,5,26,60,1
+A-0635,After,2026-11-20,3,Prescription authorization,11,26,60,1
+A-0636,After,2026-11-21,3,Password and account,11,27,60,1
+A-0637,After,2026-11-22,3,System access,5,26,60,1
+A-0638,After,2026-11-23,4,Password and account,11,26,60,1
+A-0639,After,2026-11-24,4,System access,5,26,60,1
+A-0640,After,2026-11-25,4,Multifactor authentication,5,26,60,1
+A-0641,After,2026-11-26,4,VPN / Citrix,11,26,60,1
+A-0642,After,2026-11-27,4,Prescription authorization,5,26,60,1
+A-0643,After,2026-11-28,4,Password and account,11,26,60,1
+A-0644,After,2026-11-29,4,TowsonChart login,5,26,60,1
+A-0645,After,2026-11-02,1,Prescription authorization,11,26,60,1
+A-0646,After,2026-11-03,1,Password and account,11,26,60,1
+A-0647,After,2026-11-04,1,VPN / Citrix,11,26,60,1
+A-0648,After,2026-11-05,1,System access,5,27,60,1
+A-0649,After,2026-11-06,1,Multifactor authentication,5,26,60,1
+A-0650,After,2026-11-07,1,Prescription authorization,5,26,60,1
+A-0651,After,2026-11-08,1,Website access,11,26,60,1
+A-0652,After,2026-11-09,2,Password and account,11,27,60,1
+A-0653,After,2026-11-10,2,Password and account,5,26,60,1
+A-0654,After,2026-11-11,2,Password and account,11,26,60,1
+A-0655,After,2026-11-12,2,Multifactor authentication,11,26,60,1
+A-0656,After,2026-11-13,2,TowsonChart login,5,26,60,1
+A-0657,After,2026-11-14,2,TowsonChart login,5,75,60,0
+A-0658,After,2026-11-15,2,System access,11,26,60,1
+A-0659,After,2026-11-16,3,VPN / Citrix,11,26,60,1
+A-0660,After,2026-11-17,3,VPN / Citrix,5,26,60,1
+A-0661,After,2026-11-18,3,Prescription authorization,11,26,60,1
+A-0662,After,2026-11-19,3,Password and account,11,26,60,1
+A-0663,After,2026-11-20,3,Multifactor authentication,5,26,60,1
+A-0664,After,2026-11-21,3,TowsonChart login,11,26,60,1
+A-0665,After,2026-11-22,3,Multifactor authentication,11,26,60,1
+A-0666,After,2026-11-23,4,TowsonChart login,11,26,60,1
+A-0667,After,2026-11-24,4,System access,5,26,60,1
+A-0668,After,2026-11-25,4,Website access,5,26,60,1
+A-0669,After,2026-11-26,4,TowsonChart login,5,75,60,0
+A-0670,After,2026-11-27,4,TowsonChart login,11,26,60,1
+A-0671,After,2026-11-28,4,TowsonChart login,11,26,60,1
+A-0672,After,2026-11-29,4,Prescription authorization,11,26,60,1
+A-0673,After,2026-11-02,1,Password and account,5,26,60,1
+A-0674,After,2026-11-03,1,Password and account,5,26,60,1
+A-0675,After,2026-11-04,1,TowsonChart login,5,26,60,1
+A-0676,After,2026-11-05,1,VPN / Citrix,5,75,60,0
+A-0677,After,2026-11-06,1,System access,11,26,60,1
+A-0678,After,2026-11-07,1,Prescription authorization,11,26,60,1
+A-0679,After,2026-11-08,1,TowsonChart login,11,26,60,1
+A-0680,After,2026-11-09,2,System access,11,27,60,1
+A-0681,After,2026-11-10,2,TowsonChart login,11,26,60,1
+A-0682,After,2026-11-11,2,System access,5,27,60,1
+A-0683,After,2026-11-12,2,Password and account,11,26,60,1
+A-0684,After,2026-11-13,2,Password and account,11,75,60,0
+A-0685,After,2026-11-14,2,VPN / Citrix,11,26,60,1
+A-0686,After,2026-11-15,2,System access,11,26,60,1
+A-0687,After,2026-11-16,3,System access,5,26,60,1
+A-0688,After,2026-11-17,3,Prescription authorization,5,27,60,1
+A-0689,After,2026-11-18,3,Prescription authorization,5,26,60,1
+A-0690,After,2026-11-19,3,VPN / Citrix,5,26,60,1
+A-0691,After,2026-11-20,3,Prescription authorization,11,26,60,1
+A-0692,After,2026-11-21,3,VPN / Citrix,5,26,60,1
+A-0693,After,2026-11-22,3,Website access,11,26,60,1
+A-0694,After,2026-11-23,4,Prescription authorization,11,26,60,1
+A-0695,After,2026-11-24,4,Website access,5,26,60,1
+A-0696,After,2026-11-25,4,Website access,11,26,60,1
+A-0697,After,2026-11-26,4,Password and account,11,26,60,1
+A-0698,After,2026-11-27,4,Multifactor authentication,11,26,60,1
+A-0699,After,2026-11-28,4,VPN / Citrix,5,27,60,1
+A-0700,After,2026-11-29,4,System access,11,26,60,1
+A-0701,After,2026-11-02,1,TowsonChart login,11,27,60,1
+A-0702,After,2026-11-03,1,Password and account,11,26,60,1
+A-0703,After,2026-11-04,1,TowsonChart login,11,26,60,1
+A-0704,After,2026-11-05,1,Password and account,11,26,60,1
+A-0705,After,2026-11-06,1,TowsonChart login,11,26,60,1
+A-0706,After,2026-11-07,1,Website access,5,26,60,1
+A-0707,After,2026-11-08,1,Password and account,5,26,60,1
+A-0708,After,2026-11-09,2,VPN / Citrix,5,27,60,1
+A-0709,After,2026-11-10,2,Password and account,11,26,60,1
+A-0710,After,2026-11-11,2,Password and account,11,26,60,1
+A-0711,After,2026-11-12,2,Prescription authorization,5,26,60,1
+A-0712,After,2026-11-13,2,Password and account,5,26,60,1
+A-0713,After,2026-11-14,2,Password and account,11,26,60,1
+A-0714,After,2026-11-15,2,System access,5,26,60,1
+A-0715,After,2026-11-16,3,Password and account,11,26,60,1
+A-0716,After,2026-11-17,3,Prescription authorization,5,26,60,1
+A-0717,After,2026-11-18,3,System access,11,27,60,1
+A-0718,After,2026-11-19,3,TowsonChart login,5,75,60,0
+A-0719,After,2026-11-20,3,Prescription authorization,11,26,60,1
+A-0720,After,2026-11-21,3,System access,5,26,60,1
+A-0721,After,2026-11-22,3,Password and account,5,75,60,0
+A-0722,After,2026-11-23,4,TowsonChart login,5,27,60,1
+A-0723,After,2026-11-24,4,Multifactor authentication,5,26,60,1
+A-0724,After,2026-11-25,4,TowsonChart login,11,75,60,0
+A-0725,After,2026-11-26,4,VPN / Citrix,11,27,60,1
+A-0726,After,2026-11-27,4,System access,5,26,60,1
+A-0727,After,2026-11-28,4,Website access,5,26,60,1
+A-0728,After,2026-11-29,4,System access,5,26,60,1
+A-0729,After,2026-11-02,1,TowsonChart login,11,26,60,1
+A-0730,After,2026-11-03,1,Multifactor authentication,11,26,60,1
+A-0731,After,2026-11-04,1,Prescription authorization,11,26,60,1
+A-0732,After,2026-11-05,1,Prescription authorization,11,26,60,1
+A-0733,After,2026-11-06,1,System access,5,26,60,1
+A-0734,After,2026-11-07,1,System access,5,26,60,1
+A-0735,After,2026-11-08,1,TowsonChart login,5,26,60,1
+A-0736,After,2026-11-09,2,System access,11,26,60,1
+A-0737,After,2026-11-10,2,Multifactor authentication,11,75,60,0
+A-0738,After,2026-11-11,2,TowsonChart login,11,26,60,1
+A-0739,After,2026-11-12,2,Multifactor authentication,5,27,60,1
+A-0740,After,2026-11-13,2,TowsonChart login,11,26,60,1
+A-0741,After,2026-11-14,2,TowsonChart login,11,26,60,1
+A-0742,After,2026-11-15,2,Multifactor authentication,11,26,60,1
+A-0743,After,2026-11-16,3,VPN / Citrix,11,26,60,1
+A-0744,After,2026-11-17,3,Prescription authorization,11,27,60,1
+A-0745,After,2026-11-18,3,Website access,11,26,60,1
+A-0746,After,2026-11-19,3,Website access,11,26,60,1
+A-0747,After,2026-11-20,3,System access,11,26,60,1
+A-0748,After,2026-11-21,3,TowsonChart login,11,75,60,0
+A-0749,After,2026-11-22,3,Password and account,11,26,60,1
+A-0750,After,2026-11-23,4,Password and account,11,26,60,1
